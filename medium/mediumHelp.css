@@ -1,0 +1,367 @@
+.nav{
+    display: flex; justify-content: space-between;
+    height: 80px;
+    color:white;
+}
+.logo{
+    height: 100px;
+    width: 100px;
+    font-family:inherit;
+    color: black
+}
+.in{
+    height: 40px;
+    width: 80px;
+    border-radius: 25px;
+    background-color: white;
+    color: black;
+    margin-right: 20px;
+    margin-top: 2px;
+}
+.up{
+    color: white;
+    background-color: black;
+    height: 40px;
+    width: 80px;
+    border-radius: 25px;
+}
+.abcd{
+    background-color:#ffc017;
+    height:850px; margin: 0px;
+    font-family: inherit;
+    display: flex;
+    
+}
+.abc{
+    margin-left: 250px;
+    margin-top: 225px;
+}
+.ab{
+    font-size: 80px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+.ac{
+    font-size: 28px;
+    line-height: 20px;
+}
+.ad{
+    font-family: sohne, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    line-height: 28px;
+    font-size: 20px;
+}
+.ae{
+    background-color: black;
+    color: white;
+    height: 40px;
+    width: 100px;
+    border-radius: 25px;
+    border: 0px;
+}
+.af{
+    height: 550px;
+    width: 700px;
+    margin-top: 150px;
+    margin-left: 100px;
+
+}
+.efgh{
+    background-color: white;
+    display: flex;
+    justify-content: center;
+
+}
+.ef{
+    margin-top: 100px;
+    font-family: inherit;
+    font-size: 48px;
+    line-height:52px;
+    letter-spacing:-0.04em;
+}
+.gh{
+    display:flex;
+    justify-content: center;
+    letter-spacing:-0.04em;
+    line-height: 28px;
+}
+.hii{
+    display:flex;
+    justify-content: center;
+    border-bottom: 1.5px solid black;
+    margin: 20px;
+}
+.hii2{
+    display:flex;
+    justify-content: center;
+    border-bottom: 1.5px solid black;
+    margin: 20px;
+}
+.test{
+    font-size: 20px;
+    line-height: 24px;
+    font-weight: 500;
+    font-family:"Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+.test2{
+    margin-top: 20px;
+    margin-left: -100px;
+}
+.hii3{
+    display:flex;
+    justify-content: center;
+    margin: 20px;
+}
+.ijkl{
+    background-color: #faedaf;
+    height: auto;
+    font-family: inherit;
+    margin: 0px;
+}
+.ij{
+    font-size: 58px;
+    line-height: 52px;
+    letter-spacing: -0.04em;
+    display: flex;
+    justify-content: center;
+}
+.kl{
+    font-size: 58px;
+    line-height: 52px;
+    letter-spacing: -0.04em;
+    display: flex;
+    justify-content: center;
+}
+.ijk{
+    display: flex;
+    justify-content: center;
+}
+.jkl{
+    display: flex;
+    justify-content: center;
+}
+.dad{
+    display: flex;
+}
+.iii{
+    font-size: 40px;
+    line-height: 52px;
+    letter-spacing: -0.04em;
+    margin-left: 228px;
+}
+
+.jjj{
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    line-height: 28px;
+    font-size: 20px;
+    letter-spacing: -0.04em;
+    margin-left: 228px;
+}
+.kkk{
+    font-size: 40px;
+    line-height: 52px;
+    letter-spacing: -0.04em;
+    margin-left: 60px;
+}
+.lll{
+   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    line-height: 28px;
+    font-size: 20px;
+    letter-spacing: -0.04em;
+    margin-left:60px;   
+}
+.iij{
+    font-size: 40px;
+    line-height: 52px;
+    letter-spacing: -0.04em;
+    margin-left: 30px;
+}
+.iik{
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    line-height: 28px;
+    font-size: 20px;
+    letter-spacing: -0.04em;
+    margin-left: 30px;
+}
+.mnop{
+    margin-top: 150px;
+    
+}
+.mn{
+    display:flex;
+    justify-content: center;
+}
+.MDN{
+    display: flex;
+}
+.op{
+    font-size: 40px;
+    line-height: 52px;
+    letter-spacing: -0.04em;
+    margin-left: 180px;
+    
+}
+.oop{
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    line-height: 28px;
+    font-size: 20px;
+    letter-spacing: -0.04em;
+    margin-left: 180px;
+}
+.Rop{
+    font-size: 40px;
+    line-height: 52px;
+    letter-spacing: -0.04em;
+    margin-left: 130px;
+}
+.Roop{
+    font-family:"Helvetica Neue", Helvetica, Arial, sans-serif;
+    margin-left:135px;
+    line-height: 20px;
+    letter-spacing: -0.04em;
+    line-height: 28px;
+    font-size: 20px;
+    letter-spacing: -0.04em;
+}
+.Rooop{
+    font-size: 40px;
+    line-height: 52px;
+    letter-spacing: -0.04em;
+    margin-left: 140px;
+
+}
+.Rowop{
+    font-family:"Helvetica Neue", Helvetica, Arial, sans-serif;
+    margin-left: 140px;
+    line-height: 20px;
+    letter-spacing: -0.04em;
+    line-height: 28px;
+    font-size: 20px;
+    letter-spacing: -0.04em;
+}
+.qr{
+    border-radius: 150px;
+    height: 50px;
+    background-color:#242424;
+    color: #626768;
+    border: 0px;
+    margin: 8px;
+    padding: 16px 24px;
+    font-weight: bold;
+    gap: 32px;
+    font-size: larger;
+}
+.or{
+    border-radius: 30px;
+     padding: 16px 24px;
+    height: 50px;
+    margin: 8px;
+    border: 0px;
+    background-color:#ffc017;
+    font-weight: bold;
+    gap: 32px;
+}
+.ir{
+    border-radius: 30px;
+     padding: 16px 24px;
+    height: 50px;
+    margin: 10px;
+    border: 0px;
+    background-color:#f24d2e;
+    font-weight: bold;
+    gap: 32px;
+    
+}
+.ff{
+    border-radius: 150px;
+     padding: 16px 24px;
+    height: 50px;
+    margin: 8px;
+    border: 0px;
+    background-color:#9e39ff;
+    font-weight: bold;
+    gap: 32px;
+    font-size: larger;
+    color: white;
+
+}
+.rr{
+    color: white;
+    font-size:50px;
+    font-weight: 400;
+    letter-spacing: -0.04em;
+    margin: 10px;
+}
+.ttt{
+    display: flex;
+    justify-content: center;
+}
+.rone{
+    border-radius: 30px;
+     padding: 16px 24px;
+    height: 50px;
+    margin: 8px;
+    border: 0px;
+    background-color:#f55189;
+    font-weight: bold;
+    gap: 30px;
+    color: white;
+}
+.qwer{
+    border-radius: 30px;
+    padding: 16px 24px;
+    height: 50px;
+    margin: 5px;
+    border: 0px;
+    background-color:#34aa45;
+    font-weight: bold;
+    gap: 32px;
+}
+.rrrt{
+    color: black;
+    font-size:50px;
+    font-weight: 400;
+    letter-spacing: -0.04em;
+    display: flex;
+    justify-content: center;
+}
+.ben{
+    border-radius: 30px;
+    padding: 16px 24px;
+    height: 50px;
+    margin: 10px;
+    border: 0px;
+    background-color:#437aff;
+    font-weight: bold;
+    gap: 35px;
+    font-size: larger;
+    color: white;
+}
+.end{
+    font-family:"Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 20px;
+    display:flex;
+    justify-content: center;
+}
+.end2{
+    font-size:20px;
+    text-decoration: none;
+    display:flex;
+    color: black;
+    text-decoration: underline;
+}
+.hogo{
+    height: 100px;
+    width: 100px;
+    font-family: inherit;
+    margin-top: 40px;
+}
+.about{
+    text-decoration: none;
+    color: black;
+    text-decoration: underline;
+    margin-bottom: -10px;
+    margin-top: 50px;
+    margin-right: 15px;
+}
+.aaa{
+    text-decoration: none;
+}

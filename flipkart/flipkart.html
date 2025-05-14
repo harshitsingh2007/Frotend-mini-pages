@@ -1,0 +1,1346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>FLIPKART</title>
+  <link rel="stylesheet" href="flipkart.css">
+  <link rel="icon" href="https://www.pngitem.com/pimgs/m/3-31449_flipkart-logo-transparent-png-free-download-searchpng-flipkart.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+</head>
+
+<body>
+  <!-- navigation -->
+  <nav class="navbar-main container-fluid navbar">
+    <div class="d-flex container-fluid">
+      <a href="https://www.flipkart.com/">
+        <img
+          src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/fkheaderlogo_exploreplus-44005d.svg"
+          alt="">
+      </a>
+      <!-- search button -->
+      <div class="search">
+        <input type="text" placeholder="Search for products, brands and more" id="search-box">
+      </div>
+      <!-- serach button -->
+
+      <div class="right">
+        <!-- login -->
+        <a href="https://www.flipkart.com/account/login?ret=/" class="login">
+          <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/profile-52e0dc.svg"
+            alt="">
+          <span class="nav-letter">Login</span>
+          <img
+            src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTQiIGhlaWdodD0iMTEiIHZpZXdCb3g9IjAgMCAxNCAxMSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgZmlsdGVyPSJ1cmwoI2ZpbHRlcjBfZF80OTc0Xzc1OTY5KSI+CjxwYXRoIGQ9Ik0zIDJMNyA2TDExIDIiIHN0cm9rZT0iIzExMTExMiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8L2c+CjxkZWZzPgo8ZmlsdGVyIGlkPSJmaWx0ZXIwX2RfNDk3NF83NTk2OSIgeD0iMC4yNSIgeT0iMC4yNSIgd2lkdGg9IjEzLjUiIGhlaWdodD0iOS44MTI1IiBmaWx0ZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIGNvbG9yLWludGVycG9sYXRpb24tZmlsdGVycz0ic1JHQiI+CjxmZUZsb29kIGZsb29kLW9wYWNpdHk9IjAiIHJlc3VsdD0iQmFja2dyb3VuZEltYWdlRml4Ii8+CjxmZUNvbG9yTWF0cml4IGluPSJTb3VyY2VBbHBoYSIgdHlwZT0ibWF0cml4IiB2YWx1ZXM9IjAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDEyNyAwIiByZXN1bHQ9ImhhcmRBbHBoYSIvPgo8ZmVPZmZzZXQgZHk9IjEiLz4KPGZlR2F1c3NpYW5CbHVyIHN0ZERldmlhdGlvbj0iMSIvPgo8ZmVDb2xvck1hdHJpeCB0eXBlPSJtYXRyaXgiIHZhbHVlcz0iMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMC4xNiAwIi8+CjxmZUJsZW5kIG1vZGU9Im5vcm1hbCIgaW4yPSJCYWNrZ3JvdW5kSW1hZ2VGaXgiIHJlc3VsdD0iZWZmZWN0MV9kcm9wU2hhZG93XzQ5NzRfNzU5NjkiLz4KPGZlQmxlbmQgbW9kZT0ibm9ybWFsIiBpbj0iU291cmNlR3JhcGhpYyIgaW4yPSJlZmZlY3QxX2Ryb3BTaGFkb3dfNDk3NF83NTk2OSIgcmVzdWx0PSJzaGFwZSIvPgo8L2ZpbHRlcj4KPC9kZWZzPgo8L3N2Zz4K"
+            alt="" class="arrow">
+        </a>
+        <!-- login -->
+
+        <!-- cart -->
+        <a href="https://www.flipkart.com/viewcart?otracker=Cart_Icon_Click">
+          <img
+            src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/header_cart-eed150.svg"
+            alt="">
+          <span class="nav-letter">Cart</span>
+        </a>
+        <!-- cart -->
+
+        <!-- become a seller -->
+        <a href="https://seller.flipkart.com/fiv?otracker=flipkart_footer_footer_links">
+          <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/Store-9eeae2.svg"
+            alt="">
+          <span class="nav-letter">Become a Seller</span>
+
+        </a>
+        <!-- become a seller -->
+
+        <!-- droupdown-toggle -->
+        <a href="#" id="dropdownMenuButton1" data-bs-toggle="dropdown"></a>
+        <div class="dropdown droupdown-menu">
+          <button class="btn " type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown">
+            <img
+              src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/header_3verticalDots-ea7819.svg"
+              alt="">
+          </button>
+          <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+            <li><a class="dropdown-item" href="/communication-preferences/push?t=all">
+                <img
+                  src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/notificationPreferences-cfffaf.svg"
+                  alt="">
+                Notification Preferences</a></li>
+            </a></li>
+            <li><a class="dropdown-item" href="">
+                <img
+                  src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/helpcenter-7d90c0.svg"
+                  alt="">
+                24x7 Customer Care</a></li>
+            </a></li>
+            <li><a class="dropdown-item" href="">
+                <img
+                  src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/advertise-298691.svg"
+                  alt="">
+                Advertise</a></li>
+            </a></li>
+            <li><a class="dropdown-item" href="">
+                <img
+                  src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/downloadApp-2ea657.svg"
+                  alt="">
+                Download App</a></li>
+            </a></li>
+          </ul>
+        </div>
+        </a>
+      </div>
+  </nav>
+  <!-- navigation ended -->
+
+<!-- chocies -->
+<div class="choices-container">
+  <div class="choices-title">
+       <div class="choices-item">
+        <a href="">
+          <img src="https://rukminim2.flixcart.com/flap/80/80/image/29327f40e9c4d26b.png?q=100" alt="">
+           <p>Kilos</p>
+        </a>
+       </div>
+
+       <div class="choices-item">
+        <a href="">
+          <img src="https://rukminim2.flixcart.com/flap/80/80/image/22fddf3c7da4c4f4.png?q=100" alt="">
+           <p>Mobiles</p>
+        </a>
+       </div>
+
+       <div class="choices-item">
+        <a href="">
+          <img src="https://rukminim2.flixcart.com/fk-p-flap/80/80/image/0d75b34f7d8fbcb3.png?q=100" alt="">
+           <p>
+            <div class="dropdown">
+              <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                 Fashion
+                </button>
+                <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Action</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+                <li><a class="dropdown-item" href="#">Something else here</a></li>
+              </ul>
+            </div>
+           </p>
+        </a>
+       </div>
+
+       <div class="choices-item">
+        <a href="">
+          <img src="https://rukminim2.flixcart.com/flap/80/80/image/69c6589653afdb9a.png?q=100" alt="">
+           <p>Electronics</p>
+        </a>
+       </div>
+
+       <div class="choices-item">
+        <a href="">
+          <img src="https://rukminim2.flixcart.com/flap/80/80/image/ab7e2b022a4587dd.jpg?q=100" alt="">
+           <p>Home & Furniture</p>
+        </a>
+       </div>
+
+       <div class="choices-item">
+        <a href="">
+          <img src="https://rukminim2.flixcart.com/fk-p-flap/80/80/image/0139228b2f7eb413.jpg?q=100" alt="">
+          <p>Appliances</p>
+        </a>
+      </div>
+      
+      <div class="choices-item">
+        <a href="">
+          <img src="https://rukminim2.flixcart.com/flap/80/80/image/71050627a56b4693.png?q=100" alt="">
+          <p>Flight Bookings</p>
+        </a>
+      </div>
+      
+      <div class="choices-item">
+        <a href="">
+          <img src="https://rukminim2.flixcart.com/flap/80/80/image/dff3f7adcf3a90c6.png?q=100" alt="">
+          <p>Beauty, Toys & More</p>
+        </a>
+       </div>
+
+       <div class="choices-item">
+        <a href="">
+          <img src="https://rukminim2.flixcart.com/fk-p-flap/80/80/image/05d708653beff580.png?q=100" alt="">
+           <p>Two Wheelers</p>
+        </a>
+       </div>
+  </div>
+</div>  
+<!-- choices -->
+<div style="background-color:#F1F2F4">
+  <!-- advertisment -->
+  <div id="carouselExampleControls" class="carousel slide container-90" data-bs-ride="carousel" data-bs-interval="3000" style="margin-top: 50px;">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://rukminim2.flixcart.com/fk-p-flap/1620/270/image/766ea612e03ff01d.jpg?q=20"
+          class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="https://rukminim2.flixcart.com/fk-p-flap/1620/270/image/f454b1f18e9ea9d3.jpg?q=20"
+          class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="https://rukminim2.flixcart.com/fk-p-flap/1620/270/image/f8dae5ce006b7d54.jpg?q=20"
+          class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="https://rukminim2.flixcart.com/fk-p-flap/1620/270/image/a6d74b7e7af9bcdc.jpg?q=20"
+          class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="https://rukminim2.flixcart.com/fk-p-flap/1620/270/image/ba7f29f7ecb4c88b.jpg?q=20"
+          class="d-block w-100" alt="...">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+  <!-- advertisment -->
+ 
+<!-- beauty,food,product -->
+<div class="pick-styles-container">
+  <div>
+    <h2>Beauty, Food, Toys & more</h2>
+  </div>
+
+  <div class="pick-styles1">
+    <div class="pick-styles-item">
+      <a href="">
+        <img srcset="https://rukminim2.flixcart.com/image/120/120/kzzw5u80/coffee/s/b/x/-original-imagbwf3wvhzfh5z.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/kzzw5u80/coffee/s/b/x/-original-imagbwf3wvhzfh5z.jpeg?q=60 2x, " alt="">
+        <div class="pick-styles-title">Coffee Powder</div>
+        <div class="pick-styles-prices">Upto 80% Off</div>
+      </a>
+    </div>
+
+    <div class="pick-styles-item">
+      <a href="">
+        <img srcset="https://rukminim2.flixcart.com/image/120/120/kx50gi80/pen/h/z/k/119766-flair-original-imag9nzubznagufg.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/kx50gi80/pen/h/z/k/119766-flair-original-imag9nzubznagufg.jpeg?q=60 2x, " alt="">
+        <div class="pick-styles-title">Top Selling Stationery</div>
+        <div class="pick-styles-prices">From ₹49</div>
+      </a>
+    </div>
+
+    <div class="pick-styles-item">
+      <a href="">
+        <img srcset="https://rukminim2.flixcart.com/image/120/120/k0plpjk0/remote-control-toy/9/g/k/4-function-remote-control-high-speed-big-racing-car-toy-funkey-original-imafkg33umd8dy93.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/k0plpjk0/remote-control-toy/9/g/k/4-function-remote-control-high-speed-big-racing-car-toy-funkey-original-imafkg33umd8dy93.jpeg?q=60 2x, " alt="">
+        <div class="pick-styles-title">Remote Control Toys</div>
+        <div class="pick-styles-prices">Up to 80% Off</div>
+      </a>
+    </div>
+
+    <div class="pick-styles-item">
+      <a href="">
+        <img srcset="https://rukminim2.flixcart.com/image/120/120/k6fd47k0/nut-dry-fruit/p/z/7/200-100-natural-california-pouch-happilo-original-imafzvw2tcazeur6.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/k6fd47k0/nut-dry-fruit/p/z/7/200-100-natural-california-pouch-happilo-original-imafzvw2tcazeur6.jpeg?q=60 2x, " alt="">
+        <div class="pick-styles-title">Dry Fruits</div>
+        <div class="pick-styles-prices">Upto 75% Off</div>
+      </a>
+    </div>
+
+    <div class="pick-styles-item">
+      <a href="">
+        <img srcset="https://rukminim2.flixcart.com/image/120/120/jxz0brk0/stuffed-toy/n/t/s/4-feet-pink-very-beautiful-best-quality-for-special-gift-125-13-original-imafgv92puzkdytg.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/jxz0brk0/stuffed-toy/n/t/s/4-feet-pink-very-beautiful-best-quality-for-special-gift-125-13-original-imafgv92puzkdytg.jpeg?q=60 2x, " alt="">
+        <div class="pick-styles-title">Soft Toys</div>
+        <div class="pick-styles-prices">Upto 70% Off</div>
+      </a>
+    </div>
+
+    <div class="pick-styles-item">
+      <a href="">
+        <img srcset="https://rukminim2.flixcart.com/image/120/120/kdj4xow0/treadmill/b/g/c/ft098-steel-motorized-ft98-steel-motorized-motorized-fitkit-original-imafuerskytashcz.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/kdj4xow0/treadmill/b/g/c/ft098-steel-motorized-ft98-steel-motorized-motorized-fitkit-original-imafuerskytashcz.jpeg?q=60 2x, " alt="">
+        <div class="pick-styles-title">Treadmill, Exercise Bikes & More</div>
+        <div class="pick-styles-prices">Up to 70% Off</div>
+      </a>
+    </div>
+
+    <div class="pick-styles-item">
+      <a href="">
+        <img srcset="https://rukminim2.flixcart.com/image/120/120/kl5hh8w0/puzzle/g/n/g/60-wooden-earth-jigsaw-puzzle-60-pcs-webby-original-imagyc8hsdztzdzb.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/kl5hh8w0/puzzle/g/n/g/60-wooden-earth-jigsaw-puzzle-60-pcs-webby-original-imagyc8hsdztzdzb.jpeg?q=60 2x, " alt="">
+        <div class="pick-styles-title">Puzzles & Cubes</div>
+        <div class="pick-styles-prices">From ₹ 79</div>
+      </a>
+    </div>
+  </div>
+</div>
+<!-- beauty,food,product -->
+<!-- group products -->
+<div>
+  <div style="display: flex;">
+    
+    <!-- 1st -->
+    <div class="group-product-container">
+      <div class="group-product-title">
+        <h2>Season’s Top Picks</h2>
+        <img src="https://cdn-icons-png.flaticon.com/128/14025/14025295.png" alt="">
+      </div>
+      <div class="group-product">
+        <div class="group-product-item">
+          <a href="">
+            <img srcset="https://rukminim2.flixcart.com/image/210/210/xif0q/gown/1/l/y/na-m-full-sleeve-stitched-141-tanvi-f1-js-creative-na-original-imah8xwqkwg8sjg3.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/420/420/xif0q/gown/1/l/y/na-m-full-sleeve-stitched-141-tanvi-f1-js-creative-na-original-imah8xwqkwg8sjg3.jpeg?q=60 2x, " alt="">
+            <div class="group-title">Women's Gowns</div>
+            <div class="group-prices">Min. 50% Off</div>
+          </a>
+        </div>
+
+        <div class="group-product-item">
+            <a href="">
+              <img srcset="https://rukminim2.flixcart.com/image/210/210/xif0q/wall-clock/d/f/3/handpainted-peacock-wall-clock-32-5-wc-331-analog-divinecraft-32-original-imah5eaqjchcgs7t.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/420/420/xif0q/wall-clock/d/f/3/handpainted-peacock-wall-clock-32-5-wc-331-analog-divinecraft-32-original-imah5eaqjchcgs7t.jpeg?q=60 2x, " alt="">
+              <div class="group-title">Clocks</div>
+              <div class="group-prices">Min. 50% Off</div>
+            </a>
+        </div>
+      </div>
+
+
+      <div class="group-product">
+        <div class="group-product-item">
+          <a href="">
+            <img srcset="https://rukminim2.flixcart.com/image/210/210/xif0q/sari/m/r/x/free-rama-saree-kakadiya-creation-unstitched-original-imahf3p8hhrvrwfw.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/420/420/xif0q/sari/m/r/x/free-rama-saree-kakadiya-creation-unstitched-original-imahf3p8hhrvrwfw.jpeg?q=60 2x, " alt="">
+            <div class="group-title">Women's Sarees</div>
+            <div class="group-prices">Min. 50% Off</div>
+          </a>
+        </div>
+        <div class="group-product-item">
+          <a href="">
+            <img srcset="https://rukminim2.flixcart.com/image/210/210/xif0q/bat/w/i/q/800-900-hitman-hard-fiber-tennis-ball-for-kids-15-yrs-short-original-imahare2hbdg8bny.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/420/420/xif0q/bat/w/i/q/800-900-hitman-hard-fiber-tennis-ball-for-kids-15-yrs-short-original-imahare2hbdg8bny.jpeg?q=60 2x, " alt="">
+            <div class="group-title">Cricket</div>
+            <div class="group-prices">Min. 50% Off</div>
+          </a>
+        </div>
+      </div>
+    </div>
+<!-- 1st -->
+
+<!-- 2nd -->
+<div class="group-product-container">
+  <div class="group-product-title">
+    <h2>Summer Fashion</h2>
+    <img src="https://cdn-icons-png.flaticon.com/128/14025/14025295.png" alt="">
+  </div>
+  <div class="group-product">
+    <div class="group-product-item">
+      <a href="">
+        <img srcset="https://rukminim2.flixcart.com/image/210/210/xif0q/shopsy-shoe/e/m/g/9-566-copser-gray-original-imah5fzyyxj2sgws.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/420/420/xif0q/shopsy-shoe/e/m/g/9-566-copser-gray-original-imah5fzyyxj2sgws.jpeg?q=60 2x, " alt="">
+        <div class="group-title">Men’s Casual Shoes</div>
+        <div class="group-prices">Min. 70% Off</div>
+      </a>
+    </div>
+
+    <div class="group-product-item">
+        <a href="">
+          <img srcset="https://rukminim2.flixcart.com/image/210/210/xif0q/slipper-flip-flop/g/g/l/7-slippers-for-men-rootbook-black-original-imah82tp7mznnsra.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/420/420/xif0q/slipper-flip-flop/g/g/l/7-slippers-for-men-rootbook-black-original-imah82tp7mznnsra.jpeg?q=60 2x, " alt="">
+          <div class="group-title">Men’s Slippers & Flip Fl...</div>
+          <div class="group-prices">Min. 70% Off</div>
+        </a>
+    </div>
+  </div>
+
+
+  <div class="group-product">
+    <div class="group-product-item">
+      <a href="">
+        <img srcset="https://rukminim2.flixcart.com/image/210/210/xif0q/boxer/j/b/u/s-bo-men-5-ontino-original-imah38je9uuyhpx5.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/420/420/xif0q/boxer/j/b/u/s-bo-men-5-ontino-original-imah38je9uuyhpx5.jpeg?q=60 2x, " alt="">
+        <div class="group-title">Men's Boxers</div>
+        <div class="group-prices">Min. 50% Off</div>
+      </a>
+    </div>
+    <div class="group-product-item">
+      <a href="">
+        <img srcset="https://rukminim2.flixcart.com/image/210/210/xif0q/shoe/l/i/r/9-sports-ravdi-white-original-imah4ucfvyqbhkpr.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/420/420/xif0q/shoe/l/i/r/9-sports-ravdi-white-original-imah4ucfvyqbhkpr.jpeg?q=60 2x, " alt="">
+        <div class="group-title">Men’s Sports Shoes</div>
+        <div class="group-prices">Min. 70% Off</div>
+      </a>
+    </div>
+  </div>
+</div>
+  <!-- 2nd -->
+<!-- 3rd -->
+<div class="group-product-container">
+  <div class="group-product-title">
+    <h2>Make Your Home Stylish</h2>
+    <img src="https://cdn-icons-png.flaticon.com/128/14025/14025295.png" alt="">
+  </div>
+  <div class="group-product">
+    <div class="group-product-item">
+      <a href="">
+        <img srcset="https://rukminim2.flixcart.com/image/210/210/xif0q/mosquito-net/j/y/q/king-size-bed-polyester-double-bed-with-saviours-suitable-for-6-original-imahatxhvxt7hevg.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/420/420/xif0q/mosquito-net/j/y/q/king-size-bed-polyester-double-bed-with-saviours-suitable-for-6-original-imahatxhvxt7hevg.jpeg?q=60 2x, " alt="">
+        <div class="group-title">Mosquito Nets</div>
+        <div class="group-prices">Min. 50% Off</div>
+      </a>
+    </div>
+
+    <div class="group-product-item">
+        <a href="">
+          <img srcset="https://rukminim2.flixcart.com/image/210/210/xif0q/wall-clock/w/l/h/beautiful-designer-decorative-premium-lord-hanuman-ji-wall-clock-original-imah23zfszquebgc.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/420/420/xif0q/wall-clock/w/l/h/beautiful-designer-decorative-premium-lord-hanuman-ji-wall-clock-original-imah23zfszquebgc.jpeg?q=60 2x, " alt="">
+          <div class="group-title">Wall Clocks</div>
+          <div class="group-prices">Min. 50% Off</div>
+        </a>
+    </div>
+  </div>
+
+
+  <div class="group-product">
+    <div class="group-product-item">
+      <a href="">
+        <img srcset="https://rukminim2.flixcart.com/image/210/210/xif0q/mat/k/u/j/large-artificial-grass-2-chag2x5-home-grown-original-imah8hadeehgrd2c.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/420/420/xif0q/mat/k/u/j/large-artificial-grass-2-chag2x5-home-grown-original-imah8hadeehgrd2c.jpeg?q=60 2x, " alt="">
+        <div class="group-title">Mats</div>
+        <div class="group-prices">Min. 50% Off</div>
+      </a>
+    </div>
+    <div class="group-product-item">
+      <a href="">
+        <img srcset="https://rukminim2.flixcart.com/image/210/210/xif0q/bedsheet/r/b/x/dqf37-1-dqf37-fitted-elastic-dream-weaverz-original-imah83ps6gjg8mxf.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/420/420/xif0q/bedsheet/r/b/x/dqf37-1-dqf37-fitted-elastic-dream-weaverz-original-imah83ps6gjg8mxf.jpeg?q=60 2x, " alt="">
+        <div class="group-title">BedSheet</div>
+        <div class="group-prices">Min. 50% Off</div>
+      </a>
+    </div>
+  </div>
+</div>
+ <!-- 3rd -->
+</div>
+</div>
+<!-- group product -->
+<!-- group product-2 -->
+<div>
+  <div style="display: flex;">
+    
+    <!-- 1st -->
+    <div class="group-product-container">
+      <div class="group-product-title">
+        <h2>Season’s Top Picks</h2>
+        <img src="https://cdn-icons-png.flaticon.com/128/14025/14025295.png" alt="">
+      </div>
+      <div class="group-product">
+        <div class="group-product-item">
+          <a href="">
+            <img srcset="https://rukminim2.flixcart.com/image/210/210/xif0q/gown/1/l/y/na-m-full-sleeve-stitched-141-tanvi-f1-js-creative-na-original-imah8xwqkwg8sjg3.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/420/420/xif0q/gown/1/l/y/na-m-full-sleeve-stitched-141-tanvi-f1-js-creative-na-original-imah8xwqkwg8sjg3.jpeg?q=60 2x, " alt="">
+            <div class="group-title">Women's Gowns</div>
+            <div class="group-prices">Min. 50% Off</div>
+          </a>
+        </div>
+
+        <div class="group-product-item">
+            <a href="">
+              <img srcset="https://rukminim2.flixcart.com/image/210/210/xif0q/wall-clock/d/f/3/handpainted-peacock-wall-clock-32-5-wc-331-analog-divinecraft-32-original-imah5eaqjchcgs7t.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/420/420/xif0q/wall-clock/d/f/3/handpainted-peacock-wall-clock-32-5-wc-331-analog-divinecraft-32-original-imah5eaqjchcgs7t.jpeg?q=60 2x, " alt="">
+              <div class="group-title">Clocks</div>
+              <div class="group-prices">Min. 50% Off</div>
+            </a>
+        </div>
+      </div>
+
+
+      <div class="group-product">
+        <div class="group-product-item">
+          <a href="">
+            <img srcset="https://rukminim2.flixcart.com/image/210/210/xif0q/sari/m/r/x/free-rama-saree-kakadiya-creation-unstitched-original-imahf3p8hhrvrwfw.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/420/420/xif0q/sari/m/r/x/free-rama-saree-kakadiya-creation-unstitched-original-imahf3p8hhrvrwfw.jpeg?q=60 2x, " alt="">
+            <div class="group-title">Women's Sarees</div>
+            <div class="group-prices">Min. 50% Off</div>
+          </a>
+        </div>
+        <div class="group-product-item">
+          <a href="">
+            <img srcset="https://rukminim2.flixcart.com/image/210/210/xif0q/bat/w/i/q/800-900-hitman-hard-fiber-tennis-ball-for-kids-15-yrs-short-original-imahare2hbdg8bny.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/420/420/xif0q/bat/w/i/q/800-900-hitman-hard-fiber-tennis-ball-for-kids-15-yrs-short-original-imahare2hbdg8bny.jpeg?q=60 2x, " alt="">
+            <div class="group-title">Cricket</div>
+            <div class="group-prices">Min. 50% Off</div>
+          </a>
+        </div>
+      </div>
+    </div>
+<!-- 1st -->
+
+<!-- 2nd -->
+<div class="group-product-container">
+  <div class="group-product-title">
+    <h2>Summer Fashion</h2>
+    <img src="https://cdn-icons-png.flaticon.com/128/14025/14025295.png" alt="">
+  </div>
+  <div class="group-product">
+    <div class="group-product-item">
+      <a href="">
+        <img srcset="https://rukminim2.flixcart.com/image/210/210/xif0q/shopsy-shoe/e/m/g/9-566-copser-gray-original-imah5fzyyxj2sgws.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/420/420/xif0q/shopsy-shoe/e/m/g/9-566-copser-gray-original-imah5fzyyxj2sgws.jpeg?q=60 2x, " alt="">
+        <div class="group-title">Men’s Casual Shoes</div>
+        <div class="group-prices">Min. 70% Off</div>
+      </a>
+    </div>
+
+    <div class="group-product-item">
+        <a href="">
+          <img srcset="https://rukminim2.flixcart.com/image/210/210/xif0q/slipper-flip-flop/g/g/l/7-slippers-for-men-rootbook-black-original-imah82tp7mznnsra.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/420/420/xif0q/slipper-flip-flop/g/g/l/7-slippers-for-men-rootbook-black-original-imah82tp7mznnsra.jpeg?q=60 2x, " alt="">
+          <div class="group-title">Men’s Slippers & Flip Fl...</div>
+          <div class="group-prices">Min. 70% Off</div>
+        </a>
+    </div>
+  </div>
+
+
+  <div class="group-product">
+    <div class="group-product-item">
+      <a href="">
+        <img srcset="https://rukminim2.flixcart.com/image/210/210/xif0q/boxer/j/b/u/s-bo-men-5-ontino-original-imah38je9uuyhpx5.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/420/420/xif0q/boxer/j/b/u/s-bo-men-5-ontino-original-imah38je9uuyhpx5.jpeg?q=60 2x, " alt="">
+        <div class="group-title">Men's Boxers</div>
+        <div class="group-prices">Min. 50% Off</div>
+      </a>
+    </div>
+    <div class="group-product-item">
+      <a href="">
+        <img srcset="https://rukminim2.flixcart.com/image/210/210/xif0q/shoe/l/i/r/9-sports-ravdi-white-original-imah4ucfvyqbhkpr.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/420/420/xif0q/shoe/l/i/r/9-sports-ravdi-white-original-imah4ucfvyqbhkpr.jpeg?q=60 2x, " alt="">
+        <div class="group-title">Men’s Sports Shoes</div>
+        <div class="group-prices">Min. 70% Off</div>
+      </a>
+    </div>
+  </div>
+</div>
+<!-- 3rd -->
+<div class="group-product-3extra">
+  <a href="">
+    <img srcset="https://rukminim2.flixcart.com/www/530/730/promos/26/09/2023/6c3c5fe2-c236-4fa2-8d97-595e1e01da01.jpg?q=80 1x, https://rukminim2.flixcart.com/www/1060/1460/promos/26/09/2023/6c3c5fe2-c236-4fa2-8d97-595e1e01da01.jpg?q=60 2x, " alt="">
+  </a>
+</div>
+
+<!-- group product-2 -->
+</div>
+</div>
+<!--Sports, Healthcare & more  -->
+ <div class="pick-styles-container">
+    <div>
+      <h2>Sports, Healthcare & more</h2>
+    </div>
+
+    <div class="pick-styles1">
+
+      <div class="pick-styles-item">
+        <a href="">
+          <img srcset="https://rukminim2.flixcart.com/image/120/120/kdbzqfk0/bar/8/h/q/push-up-bar-0-8-long-ankaro-original-imafu9dmvdk3rzvy.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/kdbzqfk0/bar/8/h/q/push-up-bar-0-8-long-ankaro-original-imafu9dmvdk3rzvy.jpeg?q=60 2x, " alt="">
+          <div class="pick-styles-title">Gym Essentials</div>
+          <div class="pick-styles-prices">From ₹139</div>
+        </a>
+      </div>
+
+      <div class="pick-styles-item">
+        <a href="">
+          <img srcset="https://rukminim2.flixcart.com/image/120/120/jlph9jk0/cycle/h/f/k/skyper-26t-sskp26bk0001-16-hero-original-imaf8ru5xysfgtmx.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/jlph9jk0/cycle/h/f/k/skyper-26t-sskp26bk0001-16-hero-original-imaf8ru5xysfgtmx.jpeg?q=60 2x, " alt="">
+          <div class="pick-styles-title">Non-Geared Cycles</div>
+          <div class="pick-styles-prices">Up to 40% Off</div>
+        </a>
+      </div>
+   
+      <div>
+        <a href="">
+          <img srcset="https://rukminim2.flixcart.com/image/120/120/klzhq4w0/jam-spread/w/q/u/510-chocolate-peanut-butter-crunchy-510g-jar-nut-butter-original-imagyzpqqfaguxny.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/klzhq4w0/jam-spread/w/q/u/510-chocolate-peanut-butter-crunchy-510g-jar-nut-butter-original-imagyzpqqfaguxny.jpeg?q=60 2x, " alt="">
+          <div class="pick-styles-title">Food Spreads</div>
+          <div class="pick-styles-prices">Upto 75% Off</div>
+        </a>
+      </div>
+
+      <div>
+        <a href="">
+          <img srcset="https://rukminim2.flixcart.com/image/120/120/kzegk280/action-figure/9/v/t/3-30155-mcfarlane-2-5-original-imagbeyyzehpyk2m.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/kzegk280/action-figure/9/v/t/3-30155-mcfarlane-2-5-original-imagbeyyzehpyk2m.jpeg?q=60 2x, " alt="">
+          <div class="pick-styles-title">Best of Action Toys</div>
+          <div class="pick-styles-prices">Up to 70% Off</div>
+        </a>
+      </div>
+
+      <div>
+        <a href="">
+          <img srcset="https://rukminim2.flixcart.com/image/120/120/l51d30w0/shopsy-sport-mat/p/w/s/anadi-01-yoga-mat-4-30-anadi-enterprise-15-original-imagfsxudxcm7r48.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/l51d30w0/shopsy-sport-mat/p/w/s/anadi-01-yoga-mat-4-30-anadi-enterprise-15-original-imagfsxudxcm7r48.jpeg?q=60 2x, " alt="">
+          <div class="pick-styles-title">Yoga Mat</div>
+          <div class="pick-styles-prices">From ₹ 159</div>
+        </a>
+      </div>
+
+      <div>
+        <a href="">
+          <img srcset="https://rukminim2.flixcart.com/image/120/120/kl5hh8w0/puzzle/g/n/g/60-wooden-earth-jigsaw-puzzle-60-pcs-webby-original-imagyc8hsdztzdzb.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/kl5hh8w0/puzzle/g/n/g/60-wooden-earth-jigsaw-puzzle-60-pcs-webby-original-imagyc8hsdztzdzb.jpeg?q=60 2x, " alt="">
+          <div class="pick-styles-title">Puzzles & Cubes</div>
+          <div class="pick-styles-prices">From ₹ 79</div>
+        </a>
+      </div>
+
+      <div>
+        <a href="">
+          <img srcset="https://rukminim2.flixcart.com/image/120/120/kkimfm80/tea/z/n/1/premium-pouch-regular-tea-powder-tata-original-imafzuf2mnubzphd.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/kkimfm80/tea/z/n/1/premium-pouch-regular-tea-powder-tata-original-imafzuf2mnubzphd.jpeg?q=60 2x, " alt="">
+          <div class="pick-styles-title">Tea Powder</div>
+          <div class="pick-styles-prices">Upto 75% Off</div>
+        </a>
+      </div>
+    </div>
+
+ </div>
+<!--Sports, Healthcare & more -->
+<!-- Grooming, Books, Auto & more -->
+<div class="pick-styles-container">
+  <div>
+    <h2>Grooming, Books, Auto & more</h2>
+  </div>
+
+  <div class="pick-styles1">
+
+    <div class="pick-styles-item">
+    <a href="">
+    <img srcset="https://rukminim2.flixcart.com/image/120/120/l58iaa80/electric-cycle/i/y/f/-original-imagfykthgudy4qz.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/l58iaa80/electric-cycle/i/y/f/-original-imagfykthgudy4qz.jpeg?q=60 2x, " alt="">
+    <div class="pick-styles-title">Electric Cycle</div>
+    <div class="pick-styles-prices">Up to 40% Off</div>
+    </a>
+  </div>
+
+    <div class="pick-styles-item">
+    <a href="">
+    <img srcset="https://rukminim2.flixcart.com/image/120/120/kdj4xow0/treadmill/b/g/c/ft098-steel-motorized-ft98-steel-motorized-motorized-fitkit-original-imafuerskytashcz.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/kdj4xow0/treadmill/b/g/c/ft098-steel-motorized-ft98-steel-motorized-motorized-fitkit-original-imafuerskytashcz.jpeg?q=60 2x, " alt="">
+    <div class="pick-styles-title">Treadmill, Exercise Bikes & More</div>
+    <div class="pick-styles-prices">Up to 70% Off</div>
+    </a>
+  </div>
+
+    <div class="pick-styles-item">
+    <a href="">
+    <img srcset="https://rukminim2.flixcart.com/image/120/120/xif0q/musical-keyboard/a/z/d/37-0-45-37-keys-beston-original-imagyqf8tfvn9xzy.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/xif0q/musical-keyboard/a/z/d/37-0-45-37-keys-beston-original-imagyqf8tfvn9xzy.jpeg?q=60 2x, " alt="">
+    <div class="pick-styles-title">Musical Keyboards</div>
+    <div class="pick-styles-prices">up to 70% off</div>
+    </a>
+  </div>
+
+    <div class="pick-styles-item">
+    <a href="">
+    <img srcset="https://rukminim2.flixcart.com/image/120/120/xif0q/book/t/6/f/then-she-was-gone-original-imah4hz2mhrfgkpy.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/xif0q/book/t/6/f/then-she-was-gone-original-imah4hz2mhrfgkpy.jpeg?q=60 2x, " alt="">
+    <div class="pick-styles-title">Fiction Books</div>
+    <div class="pick-styles-prices">Up to 70% off</div>
+    </a>
+  </div>
+
+    <div class="pick-styles-item">
+    <a href="">
+    <img srcset="https://rukminim2.flixcart.com/image/120/120/ks6ef0w0/cereal-flake/q/w/h/1-oats-veggies-masala-oats-pouch-yogabar-original-imag5suhzvwy3xh4.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/ks6ef0w0/cereal-flake/q/w/h/1-oats-veggies-masala-oats-pouch-yogabar-original-imag5suhzvwy3xh4.jpeg?q=60 2x, " alt="">
+    <div class="pick-styles-title">Breakfast Cereal</div>
+    <div class="pick-styles-prices">Upto 75% Off</div>
+    </a>
+  </div>
+
+    <div class="pick-styles-item">
+    <a href="">
+    <img srcset="https://rukminim2.flixcart.com/image/120/120/kkimfm80/tea/z/n/1/premium-pouch-regular-tea-powder-tata-original-imafzuf2mnubzphd.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/kkimfm80/tea/z/n/1/premium-pouch-regular-tea-powder-tata-original-imafzuf2mnubzphd.jpeg?q=60 2x, " alt="">
+    <div class="pick-styles-title">Tea Powder</div>
+    <div class="pick-styles-prices">Upto 75% Off</div>
+    </a>
+  </div>
+
+    <div class="pick-styles-item">
+    <a href="">
+    <img srcset="https://rukminim2.flixcart.com/image/120/120/kiqbma80-0/musical-toy/s/k/b/xylophone-guitar-wooden-kids-first-musical-sound-instrument-toy-original-imafyfszcjkjcwwz.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/kiqbma80-0/musical-toy/s/k/b/xylophone-guitar-wooden-kids-first-musical-sound-instrument-toy-original-imafyfszcjkjcwwz.jpeg?q=60 2x, " alt="">
+    <div class="pick-styles-title">Musical Toys</div>
+    <div class="pick-styles-prices">Under 199</div>
+    </a>
+  </div>
+
+  </div>
+</div>
+<!-- Grooming, Books, Auto & more -->
+<!-- furniture deals -->
+<div class="pick-styles-container">
+  <div class="pick-styles">
+    <h2>Furniture Deals</h2>
+  </div>
+
+  <div class="pick-styles1">
+    <div class="pick-styles-item">
+      <a href="">
+        <img srcset="https://rukminim2.flixcart.com/image/120/120/j5ihlzk0/bed-mattress/2/y/c/6-48-75-skbnnldb75x48x06-bonnell-spring-peps-original-imaevnpjqz2mwyrz.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/j5ihlzk0/bed-mattress/2/y/c/6-48-75-skbnnldb75x48x06-bonnell-spring-peps-original-imaevnpjqz2mwyrz.jpeg?q=60 2x, " alt="">
+        <div class="pick-styles-title">Mattresses</div>
+        <div class="pick-styles-prices">From ₹2,990</div>
+      </a>
+    </div>
+
+    <div class="pick-styles-item">
+      <a href="">
+        <img srcset="https://rukminim2.flixcart.com/image/120/120/l4d2ljk0/sofa-sectional/x/j/l/left-facing-180-34-aqua-blue-241-3-polyester-80-steffan-l-sheped-original-imagf9zer8ptqhrh.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/l4d2ljk0/sofa-sectional/x/j/l/left-facing-180-34-aqua-blue-241-3-polyester-80-steffan-l-sheped-original-imagf9zer8ptqhrh.jpeg?q=60 2x, " alt="">
+        <div class="pick-styles-title">Sofa & Sectional</div>
+        <div class="pick-styles-prices">From ₹7,999</div>
+      </a>
+    </div>
+
+    <div class="pick-styles-item">
+      <a href="">
+        <img srcset="https://rukminim2.flixcart.com/image/120/120/xif0q/office-study-chair/z/t/2/1-teak-sagun-58-42-js-29-beaatho-121-92-original-imagrwgshgp2bhwv.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/xif0q/office-study-chair/z/t/2/1-teak-sagun-58-42-js-29-beaatho-121-92-original-imagrwgshgp2bhwv.jpeg?q=60 2x, " alt="">
+        <div class="pick-styles-title">Office Study Chairs</div>
+        <div class="pick-styles-prices">From ₹1,890</div>
+      </a>
+    </div>
+
+    <div class="pick-styles-item">
+      <a href="">
+        <img srcset="https://rukminim2.flixcart.com/image/120/120/jm9hfgw0/bed/h/g/g/king-na-rosewood-sheesham-bkwl05nhbs0401d1p-flipkart-perfect-original-imaf97cwhvgnwg95.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/jm9hfgw0/bed/h/g/g/king-na-rosewood-sheesham-bkwl05nhbs0401d1p-flipkart-perfect-original-imaf97cwhvgnwg95.jpeg?q=60 2x, " alt="">
+        <div class="pick-styles-title">Beds</div>
+        <div class="pick-styles-prices">From ₹1,790</div>
+      </a>
+    </div>
+
+    <div class="pick-styles-item">
+      <a href="">
+        <img srcset="https://rukminim2.flixcart.com/image/120/120/kb9ou4w0/tv-entertainment-unit/f/x/h/particle-board-za0022wh-barewether-white-with-walnut-original-imafsnnntmvsysap.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/kb9ou4w0/tv-entertainment-unit/f/x/h/particle-board-za0022wh-barewether-white-with-walnut-original-imafsnnntmvsysap.jpeg?q=60 2x, " alt="">
+        <div class="pick-styles-title">TV Units</div>
+        <div class="pick-styles-prices">From ₹1,249</div>
+      </a>
+    </div>
+
+    <div class="pick-styles-item">
+      <a href="">
+        <img srcset="https://rukminim2.flixcart.com/image/120/120/xif0q/sofa-bed/3/q/4/-original-imagm9ckhma9u8a3.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/xif0q/sofa-bed/3/q/4/-original-imagm9ckhma9u8a3.jpeg?q=60 2x, " alt="">
+        <div class="pick-styles-title">Sofa Beds</div>
+        <div class="pick-styles-prices">From ₹6,099</div>
+      </a>
+    </div>
+
+    <div class="pick-styles-item">
+      <a href="">
+        <img srcset="https://rukminim2.flixcart.com/image/120/120/xif0q/outdoor-set/i/j/d/110-brown-4-1-rattan-760-apple-brown-alisha-craft-550-brown-original-imagb5ffcq82hcxz.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/xif0q/outdoor-set/i/j/d/110-brown-4-1-rattan-760-apple-brown-alisha-craft-550-brown-original-imagb5ffcq82hcxz.jpeg?q=60 2x, " alt="">
+        <div class="pick-styles-title">Outdoor Chairs</div>
+        <div class="pick-styles-prices">From ₹990</div>
+      </a>
+    </div>
+  </div>
+</div>
+<!-- furniture deals -->
+<!-- travel essential pick -->
+ <div>
+  <div>
+
+  </div>
+ </div>
+<!-- travel essential pick -->
+<!-- top deals -->
+<div class="pick-styles-container">
+  <div class="pick-styles">
+    <h2>Top Deals</h2>
+  </div>
+
+  <div class="pick-styles1">
+
+    <div>
+      <a href="">
+      <img srcset="https://rukminim2.flixcart.com/image/120/120/xif0q/tablet/r/4/m/-original-imagj72vqsfqgzpf.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/xif0q/tablet/r/4/m/-original-imagj72vqsfqgzpf.jpeg?q=60 2x, " alt="">
+      <div>Apple iPads</div>
+      <div>Shop Now!</div>
+    </a>
+  </div>
+
+  <div>
+    <a href="">
+    <img srcset="https://rukminim2.flixcart.com/image/120/120/xif0q/camera-bag/backpack/c/l/8/dslr-slr-camera-lens-shoulder-backpack-case-for-canon-nikon-original-imah3haqaezgr6pr.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/xif0q/camera-bag/backpack/c/l/8/dslr-slr-camera-lens-shoulder-backpack-case-for-canon-nikon-original-imah3haqaezgr6pr.jpeg?q=60 2x, " alt="">
+    <div>Instax Cameras</div>
+    <div>From ₹3,999</div>
+  </a>
+</div>
+
+<div>
+  <a href="">
+  <img srcset="https://rukminim2.flixcart.com/image/120/120/kbzergw0/instant-camera/5/c/m/instax-instant-camera-mini-11-fujifilm-original-imaft7fpmhyy5my7.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/kbzergw0/instant-camera/5/c/m/instax-instant-camera-mini-11-fujifilm-original-imaft7fpmhyy5my7.jpeg?q=60 2x, " alt="">
+  <div>Buy Now</div>
+  <div>From ₹99</div>
+</a>
+</div>
+
+<div>
+  <a href="">
+  <img srcset="https://rukminim2.flixcart.com/image/120/120/xif0q/shoe/s/c/x/-original-imagn9na9ysruzgs.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/xif0q/shoe/s/c/x/-original-imagn9na9ysruzgs.jpeg?q=60 2x, " alt="">
+  <div>U.S. Polo Assn., Highlander..</div>
+  <div>Min. 40% Off</div>
+</a>
+</div>
+
+<div>
+  <a href="">
+    <img srcset="https://rukminim2.flixcart.com/fk-p-flap/120/120/image/345cef25f4179b5c.jpg?q=80 1x, https://rukminim2.flixcart.com/fk-p-flap/240/240/image/345cef25f4179b5c.jpg?q=60 2x, " alt="">
+    <div>Bata, Khadim's ...</div>
+    <div>Under ₹499</div>
+</a>
+</div>
+
+<div>
+  <a href="">
+  <img srcset="https://rukminim2.flixcart.com/image/120/120/kgqvlow0/battery-charger/d/a/7/apple-mhjd3hn-a-original-imafwwwfg5xgcctm.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/kgqvlow0/battery-charger/d/a/7/apple-mhjd3hn-a-original-imafwwwfg5xgcctm.jpeg?q=60 2x, " alt="">
+  <div>Buy Now</div>
+  <div>From ₹99</div>
+</a>
+</div>
+
+<div>
+  <a href="">
+  <img srcset="https://rukminim2.flixcart.com/image/120/120/k0bbb0w0/data-cable/usb-type-c-cable/u/t/w/flipkart-smartbuy-acrbb1m01-original-imafk4vq3kedyxku.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/k0bbb0w0/data-cable/usb-type-c-cable/u/t/w/flipkart-smartbuy-acrbb1m01-original-imafk4vq3kedyxku.jpeg?q=60 2x, "  alt="">
+  <div>Grab Now</div>
+  <div>From ₹49</div>
+</a>
+</div>
+
+</div>
+</div>
+<!-- top deals -->
+<!-- books toys and more -->
+<div class="pick-styles-container">
+  <div>
+    <h2>Pick Your Styles</h2>
+  </div>
+
+  <div class="pick-styles1">
+    <div class="pick-styles-item">
+      <a href="">
+        <img srcset="https://rukminim2.flixcart.com/image/120/120/kfbfr0w0/arm-sleeve/p/x/3/free-arm-gy-auto-hub-original-imafvsutr6gkvsuf.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/kfbfr0w0/arm-sleeve/p/x/3/free-arm-gy-auto-hub-original-imafvsutr6gkvsuf.jpeg?q=60 2x, " alt="">
+        <div class="pick-styles-title">Riding Glove</div>
+        <div class="pick-styles-prices">Upto 80% Off</div>
+      </a>
+    </div>
+
+    <div class="pick-styles-item">
+      <a href="">
+        <img srcset="https://rukminim2.flixcart.com/image/120/120/l3ahpjk0/air-freshener/b/b/k/10-godreg-aer-frshner-gel-skynex-original-imagegfwhgxpukvj.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/l3ahpjk0/air-freshener/b/b/k/10-godreg-aer-frshner-gel-skynex-original-imagegfwhgxpukvj.jpeg?q=60 2x, " alt="">
+        <div class="pick-styles-title">Car Air Freshener</div>
+        <div class="pick-styles-prices">From ₹199</div>
+      </a>
+  </div>
+
+  <div class="pick-styles-item">
+    <a href="">
+      <img srcset="https://rukminim2.flixcart.com/image/120/120/kw104nk0/vehicle-light-bulb/z/x/m/12-h7-geniune-9000lm-6500k-72-w-led-automotive-headlight-bulbs-original-imag8sqneb7etpg6.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/kw104nk0/vehicle-light-bulb/z/x/m/12-h7-geniune-9000lm-6500k-72-w-led-automotive-headlight-bulbs-original-imag8sqneb7etpg6.jpeg?q=60 2x, " alt="">
+      <div class="pick-styles-title">Car Light Bulb</div>
+      <div class="pick-styles-prices">Upto 70% Off</div>
+    </a>
+  </div>
+
+  <div class="pick-styles-item">
+    <a href="">
+      <img srcset="https://rukminim2.flixcart.com/image/120/120/xif0q/book/g/h/s/the-psychology-of-money-original-imah3ucqzhfxbnsq.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/xif0q/book/g/h/s/the-psychology-of-money-original-imah3ucqzhfxbnsq.jpeg?q=60 2x, " alt="">
+      <div class="pick-styles-title">Books and Books</div>
+      <div class="pick-styles-prices">Upto 90% off</div>
+    </a>
+  </div>
+
+  <div class="pick-styles-item">
+    <a href="">
+      <img srcset="https://rukminim2.flixcart.com/image/120/120/jamtevk0/two-wheeler-cover/v/f/4/fksbyellow-apache-rtr-160-flipkart-smartbuy-original-imafy658ggts6rwr.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/jamtevk0/two-wheeler-cover/v/f/4/fksbyellow-apache-rtr-160-flipkart-smartbuy-original-imafy658ggts6rwr.jpeg?q=60 2x, " alt="">
+      <div class="pick-styles-title">Bike Body Cover</div>
+      <div class="pick-styles-prices">From ₹199</div>
+    </a>
+  </div>
+
+  <div class="pick-styles-item">
+    <a href="">
+      <img srcset="https://rukminim2.flixcart.com/image/120/120/xif0q/vehicle-washing-cloth/x/s/9/8-cl11779-autosite-original-imaggzzjggnxjz6z.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/xif0q/vehicle-washing-cloth/x/s/9/8-cl11779-autosite-original-imaggzzjggnxjz6z.jpeg?q=60 2x, " alt="">
+      <div class="pick-styles-title">Vehicle Washing Cloth</div>
+      <div class="pick-styles-prices">From ₹149</div>
+    </a>
+  </div>
+
+  <div class="pick-styles-item">
+    <a href="">
+      <img srcset="https://rukminim2.flixcart.com/image/120/120/krgohow0/learning-toy/1/a/h/mapology-ultimate-indian-combo-india-with-capitals-map-puzzle-original-imag59f2vyh63v9x.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/krgohow0/learning-toy/1/a/h/mapology-ultimate-indian-combo-india-with-capitals-map-puzzle-original-imag59f2vyh63v9x.jpeg?q=60 2x, " alt="">
+      <div class="pick-styles-title">Learning & Educational Games</div>
+      <div class="pick-styles-prices">Up to 80% Off</div>
+    </a>
+  </div>
+
+</div>
+</div>
+<!-- books toys and more -->
+
+<!-- pick your styles -->
+<div class="pick-styles-container">
+<div class="pick-styles">
+  <h2>Pick Your Styles</h2>
+</div>
+
+<div class="pick-styles1">
+  <div class="pick-styles-item">
+    <a href="">
+      <img srcset="https://rukminim2.flixcart.com/image/120/120/kb9ou4w0/shoe/j/g/6/11391306-40-u-s-polo-assn-white-original-imafsnetwnyzu8x2.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/kb9ou4w0/shoe/j/g/6/11391306-40-u-s-polo-assn-white-original-imafsnetwnyzu8x2.jpeg?q=60 2x, " alt="">
+      <div class="pick-styles-title">U.S. Polo Assn., High...</div>
+      <div class="pick-styles-prices">Min. 40% Off</div>
+    </a>
+  </div>
+
+  <div class="pick-styles-item">
+    <a href="">
+    <img srcset="https://rukminim2.flixcart.com/flap/120/120/image/f1ffa6330a602013.jpeg?q=80 1x, https://rukminim2.flixcart.com/flap/240/240/image/f1ffa6330a602013.jpeg?q=60 2x, " alt="">
+    <div class="pick-styles-title">Bags, Trolleys, Lugg...</div>
+    <div class="pick-styles-prices">50-70%+Extra..</div>
+  </a>
+  </div>
+
+  <div class="pick-styles-item">
+    <a href="">
+    <img srcset="https://rukminim2.flixcart.com/image/120/120/k2z1t3k0/jacket/z/v/x/m-9298233-mast-harbour-original-imafm78vbfvdzph7.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/k2z1t3k0/jacket/z/v/x/m-9298233-mast-harbour-original-imafm78vbfvdzph7.jpeg?q=60 2x, " alt="">
+    <div class="pick-styles-title">Sweatshirts, Hoodies...</div>
+    <div class="pick-styles-prices">From ₹249</div>
+    </a>
+  </div>
+
+  <div class="pick-styles-item">
+    <a href="">
+    <img srcset="https://rukminim2.flixcart.com/image/120/120/jvmpci80/track-pant/g/w/j/s-7224489-hrx-by-hrithik-roshan-original-imafghfrgedw3zq8.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/jvmpci80/track-pant/g/w/j/s-7224489-hrx-by-hrithik-roshan-original-imafghfrgedw3zq8.jpeg?q=60 2x, " alt="">
+    <div class="pick-styles-title">Nivia, Van Heusen Fl...</div>
+    <div class="pick-styles-prices">Up to 60% Off</div>
+    </a>
+</div>
+
+<div class="pick-styles-item">
+  <a href="">
+    <img srcset="https://rukminim2.flixcart.com/image/120/120/ktyp8cw0/t-shirt/a/y/n/s-14806378-mast-harbour-original-imag76r6ba6kgj8f.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/ktyp8cw0/t-shirt/a/y/n/s-14806378-mast-harbour-original-imag76r6ba6kgj8f.jpeg?q=60 2x, " alt="">
+    <div class="pick-styles-title">Being Human, Ruf &...</div>
+    <div class="pick-styles-prices">Min. 50% Off</div>
+  </a>
+</div>
+
+  <div class="pick-styles-item">
+    <a href="">
+      <img srcset="https://rukminim2.flixcart.com/image/120/120/kylvr0w0/shirt/u/p/t/m-1596-fs-maple-killer-original-imagasvf8qupbpuz.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/kylvr0w0/shirt/u/p/t/m-1596-fs-maple-killer-original-imagasvf8qupbpuz.jpeg?q=60 2x, " alt="">
+      <div class="pick-styles-title">Ketch, Mast & Harbo...</div>
+      <div class="pick-styles-prices">From ₹399</div>
+    </a>
+  </div>
+
+  <div class="pick-styles-item">
+    <a href="">
+      <img srcset="https://rukminim2.flixcart.com/image/120/120/j2w6jrk0/hand-messenger-bag/d/2/u/hpbv468022k3-hpbv468022k3-satchel-lavie-original-imaeu56n9vmgwhnk.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/j2w6jrk0/hand-messenger-bag/d/2/u/hpbv468022k3-hpbv468022k3-satchel-lavie-original-imaeu56n9vmgwhnk.jpeg?q=60 2x, " alt="">
+      <div class="pick-styles-title">Crazy Deals on Hand...</div>
+      <div class="pick-styles-prices">Min 60% Off</div>
+    </a>
+  </div>
+
+</div>
+</div>
+<!-- pick your styles -->
+
+<!-- best of deal on tv & appliances -->
+<div class="pick-styles-container">
+  <div class="tv-appliances-container1">
+    <h2>Top Deals On TVs & Appliances</h2>
+  </div>
+
+  <div class="tv-appliances-container">
+    <div class="tv-appliances-item">
+      <a href="https://www.flipkart.com/all/~cs-0ltn93iun6/pr?sid=all&collection-tab-name=Frost-free+Refrigerators&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJGcm9tIOKCuTE2LDEyOSJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX0sInRpdGxlIjp7Im11bHRpVmFsdWVkQXR0cmlidXRlIjp7ImtleSI6InRpdGxlIiwiaW5mZXJlbmNlVHlwZSI6IlRJVExFIiwidmFsdWVzIjpbIkRvdWJsZSBEb29yIFJlZnJpZ2VyYXRvciJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX0sImhlcm9QaWQiOnsic2luZ2xlVmFsdWVBdHRyaWJ1dGUiOnsia2V5IjoiaGVyb1BpZCIsImluZmVyZW5jZVR5cGUiOiJQSUQiLCJ2YWx1ZSI6IlJGUkdOR1lWWkJXSEhXQTgiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19">
+        <img srcset="https://rukminim2.flixcart.com/image/120/120/xif0q/refrigerator-new/n/n/u/-original-imagxqmtbeftzgvs.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/xif0q/refrigerator-new/n/n/u/-original-imagxqmtbeftzgvs.jpeg?q=60 2x, " alt="">
+        <div class="tv-appliances-title">Double Door Refriger...</div>
+        <div class="tv-appliances-price">From ₹16,129</div>
+      </a>
+    </div>
+    
+    <div class="tv-appliances-item"> 
+      <a  href="https://www.flipkart.com/all/~cs-n709de0vus/pr?sid=all&collection-tab-name=Samsung+Refrigerators&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJGcm9tIOKCuTEyLDY5MCJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX0sInRpdGxlIjp7Im11bHRpVmFsdWVkQXR0cmlidXRlIjp7ImtleSI6InRpdGxlIiwiaW5mZXJlbmNlVHlwZSI6IlRJVExFIiwidmFsdWVzIjpbIlNhbXN1bmcgUmVmcmlnZXJhdG9yIl0sInZhbHVlVHlwZSI6Ik1VTFRJX1ZBTFVFRCJ9fSwiaGVyb1BpZCI6eyJzaW5nbGVWYWx1ZUF0dHJpYnV0ZSI6eyJrZXkiOiJoZXJvUGlkIiwiaW5mZXJlbmNlVHlwZSI6IlBJRCIsInZhbHVlIjoiUkZSR0hKUFgyU1JIUDZWRCIsInZhbHVlVHlwZSI6IlNJTkdMRV9WQUxVRUQifX19fX0%3D">
+        <img srcset="https://rukminim2.flixcart.com/image/120/120/xif0q/refrigerator-new/z/n/5/-original-imah7yvagce7zmwh.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/xif0q/refrigerator-new/z/n/5/-original-imah7yvagce7zmwh.jpeg?q=60 2x, " alt="">
+        <div class="tv-appliances-title">Godrej Refrigerator</div>
+        <div class="tv-appliances-price">From ₹7,240</div>
+      </a>
+    </div>
+
+    <div class="tv-appliances-item">
+      <a href="https://www.flipkart.com/all/~cs-n709de0vus/pr?sid=all&collection-tab-name=Samsung+Refrigerators&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJGcm9tIOKCuTEyLDY5MCJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX0sInRpdGxlIjp7Im11bHRpVmFsdWVkQXR0cmlidXRlIjp7ImtleSI6InRpdGxlIiwiaW5mZXJlbmNlVHlwZSI6IlRJVExFIiwidmFsdWVzIjpbIlNhbXN1bmcgUmVmcmlnZXJhdG9yIl0sInZhbHVlVHlwZSI6Ik1VTFRJX1ZBTFVFRCJ9fSwiaGVyb1BpZCI6eyJzaW5nbGVWYWx1ZUF0dHJpYnV0ZSI6eyJrZXkiOiJoZXJvUGlkIiwiaW5mZXJlbmNlVHlwZSI6IlBJRCIsInZhbHVlIjoiUkZSR0hKUFgyU1JIUDZWRCIsInZhbHVlVHlwZSI6IlNJTkdMRV9WQUxVRUQifX19fX0%3D">
+        <img srcset="https://rukminim2.flixcart.com/image/120/120/xif0q/refrigerator-new/n/1/s/-original-imah3yy4zpwwj5ty.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/xif0q/refrigerator-new/n/1/s/-original-imah3yy4zpwwj5ty.jpeg?q=60 2x, " alt="">
+        <div class="tv-appliances-title">Double Door Refriger...</div>
+        <div class="tv-appliances-price">From ₹16,129</div>
+      </a>
+    </div>
+
+    <div class="tv-appliances-item">
+      <a href="https://www.flipkart.com/all/~cs-zetmx7qy3d/pr?sid=j9e%2Cabm%2C8qx&collection-tab-name=Semi+Automatic+Top+Load+Washing+Machines&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJCdXkgTm93Il0sInZhbHVlVHlwZSI6Ik1VTFRJX1ZBTFVFRCJ9fSwidGl0bGUiOnsibXVsdGlWYWx1ZWRBdHRyaWJ1dGUiOnsia2V5IjoidGl0bGUiLCJpbmZlcmVuY2VUeXBlIjoiVElUTEUiLCJ2YWx1ZXMiOlsiU2VtaSBBdXRvbWF0aWMgV2FzaGluZyBNYWNoaW5lcyJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX0sImhlcm9QaWQiOnsic2luZ2xlVmFsdWVBdHRyaWJ1dGUiOnsia2V5IjoiaGVyb1BpZCIsImluZmVyZW5jZVR5cGUiOiJQSUQiLCJ2YWx1ZSI6IldNTkdZSENQWjVZNk5CVjQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19">
+        <img srcset="https://rukminim2.flixcart.com/image/120/120/xif0q/washing-machine-new/v/8/l/-original-imahf5wf99xxavtt.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/xif0q/washing-machine-new/v/8/l/-original-imahf5wf99xxavtt.jpeg?q=60 2x, " alt="">
+        <div class="tv-appliances-title">Semi Automatic Was...</div>
+        <div class="tv-appliances-price">Buy Now</div>
+      </a>
+    </div>
+
+    <div class="tv-appliances-item">
+      <a href="https://www.flipkart.com/all/~cs-zetmx7qy3d/pr?sid=j9e%2Cabm%2C8qx&collection-tab-name=Semi+Automatic+Top+Load+Washing+Machines&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJCdXkgTm93Il0sInZhbHVlVHlwZSI6Ik1VTFRJX1ZBTFVFRCJ9fSwidGl0bGUiOnsibXVsdGlWYWx1ZWRBdHRyaWJ1dGUiOnsia2V5IjoidGl0bGUiLCJpbmZlcmVuY2VUeXBlIjoiVElUTEUiLCJ2YWx1ZXMiOlsiU2VtaSBBdXRvbWF0aWMgV2FzaGluZyBNYWNoaW5lcyJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX0sImhlcm9QaWQiOnsic2luZ2xlVmFsdWVBdHRyaWJ1dGUiOnsia2V5IjoiaGVyb1BpZCIsImluZmVyZW5jZVR5cGUiOiJQSUQiLCJ2YWx1ZSI6IldNTkdZSENQWjVZNk5CVjQiLCJ2YWx1ZVR5cGUiOiJTSU5HTEVfVkFMVUVEIn19fX19">
+        <img srcset="https://rukminim2.flixcart.com/image/120/120/xif0q/washing-machine-new/z/0/w/-original-imah4n65j9vb2cgz.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/xif0q/washing-machine-new/z/0/w/-original-imah4n65j9vb2cgz.jpeg?q=60 2x, " alt="">
+        <div class="tv-appliances-title">Top Load Washing M...</div>
+        <div class="tv-appliances-price">Buy now</div>
+      </a>
+    </div>
+    
+    <div class="tv-appliances-item">
+      <a href="https://www.flipkart.com/all/~cs-n709de0vus/pr?sid=all&collection-tab-name=Samsung+Refrigerators&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJGcm9tIOKCuTEyLDY5MCJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX0sInRpdGxlIjp7Im11bHRpVmFsdWVkQXR0cmlidXRlIjp7ImtleSI6InRpdGxlIiwiaW5mZXJlbmNlVHlwZSI6IlRJVExFIiwidmFsdWVzIjpbIlNhbXN1bmcgUmVmcmlnZXJhdG9yIl0sInZhbHVlVHlwZSI6Ik1VTFRJX1ZBTFVFRCJ9fSwiaGVyb1BpZCI6eyJzaW5nbGVWYWx1ZUF0dHJpYnV0ZSI6eyJrZXkiOiJoZXJvUGlkIiwiaW5mZXJlbmNlVHlwZSI6IlBJRCIsInZhbHVlIjoiUkZSR0hKUFgyU1JIUDZWRCIsInZhbHVlVHlwZSI6IlNJTkdMRV9WQUxVRUQifX19fX0%3D">
+        <img srcset="https://rukminim2.flixcart.com/image/120/120/xif0q/refrigerator-new/c/l/k/-original-imagzvf2u8heqsfx.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/xif0q/refrigerator-new/c/l/k/-original-imagzvf2u8heqsfx.jpeg?q=60 2x, " alt="">
+        <div class="tv-appliances-title">Marq Refrigerator</div>
+        <div class="tv-appliances-price">From ₹8,999</div>
+      </a>
+    </div>
+
+    <div class="tv-appliances-item">
+      <a href="https://www.flipkart.com/all/~cs-n709de0vus/pr?sid=all&collection-tab-name=Samsung+Refrigerators&ctx=eyJjYXJkQ29udGV4dCI6eyJhdHRyaWJ1dGVzIjp7InZhbHVlQ2FsbG91dCI6eyJtdWx0aVZhbHVlZEF0dHJpYnV0ZSI6eyJrZXkiOiJ2YWx1ZUNhbGxvdXQiLCJpbmZlcmVuY2VUeXBlIjoiVkFMVUVfQ0FMTE9VVCIsInZhbHVlcyI6WyJGcm9tIOKCuTEyLDY5MCJdLCJ2YWx1ZVR5cGUiOiJNVUxUSV9WQUxVRUQifX0sInRpdGxlIjp7Im11bHRpVmFsdWVkQXR0cmlidXRlIjp7ImtleSI6InRpdGxlIiwiaW5mZXJlbmNlVHlwZSI6IlRJVExFIiwidmFsdWVzIjpbIlNhbXN1bmcgUmVmcmlnZXJhdG9yIl0sInZhbHVlVHlwZSI6Ik1VTFRJX1ZBTFVFRCJ9fSwiaGVyb1BpZCI6eyJzaW5nbGVWYWx1ZUF0dHJpYnV0ZSI6eyJrZXkiOiJoZXJvUGlkIiwiaW5mZXJlbmNlVHlwZSI6IlBJRCIsInZhbHVlIjoiUkZSR0hKUFgyU1JIUDZWRCIsInZhbHVlVHlwZSI6IlNJTkdMRV9WQUxVRUQifX19fX0%3D">
+        <img srcset="https://rukminim2.flixcart.com/image/120/120/xif0q/refrigerator-new/a/s/f/-original-imah4c6p6gzzh9bz.jpeg?q=80 1x, https://rukminim2.flixcart.com/image/240/240/xif0q/refrigerator-new/a/s/f/-original-imah4c6p6gzzh9bz.jpeg?q=60 2x, " alt="">
+        <div class="tv-appliances-title">Energy Efficient R...</div>
+        <div class="tv-appliances-price">From ₹14,590</div>
+      </a>
+</div>
+  </div>
+<!--best of deals on tv & appliances  -->
+</div>
+  <!-- recently viewd -->
+  <div style="padding:20px;margin: 15px; background-color: #FFFFFF;">
+
+    <div class="recently-viewed-container">
+      <div class="recently-viewed-header">
+        <h2>Recently Viewed</h2>
+
+        <img src="https://cdn-icons-png.flaticon.com/128/14025/14025295.png" alt="">
+      </div>
+      <div class="recently-viewed">
+        
+        <div class="recently-viewed-item">
+          <img srcset="https://img.fkcdn.com/image/xif0q/headphone/p/r/z/enco-buds-2-oppo-original-imagh9frfp7gxdb3.jpeg 1x, https://img.fkcdn.com/image/xif0q/headphone/p/r/z/enco-buds-2-oppo-original-imagh9frfp7gxdb3.jpeg 2x," alt="">
+          <div id="recently-viewed-item-1">Enco Buds 2 with 28 hou...</div>
+          <p>₹1599</p>
+        </div>
+        
+        <div class="recently-viewed-item">
+          <img srcset="https://img.fkcdn.com/image/kura1e80/headphone/d/e/s/eti81-eti82-oppo-original-imag7szs9dcxyrhs.jpeg 1x, https://img.fkcdn.com/image/kura1e80/headphone/d/e/s/eti81-eti82-oppo-original-imag7szs9dcxyrhs.jpeg 2x, " alt="">
+           <div id="recently-viewed-item-1">Enco Buds With 24 hou...</div>
+           <p>₹1799</p>
+        </div>
+      </div>
+    </div>
+  
+  </div>
+  <!-- recently viewed -->
+ 
+  <!-- brand discription -->
+  <div class="brand-dis">
+
+    <div class="brand-dis2">
+      <div>
+        <h2>Flipkart: The One-stop Shopping Destination</h2>
+        E-commerce is revolutionizing the way we all shop in India. Why do you want to hop from one store to another in
+        search of the latest phone when you can find it on the Internet in a single click? Not only mobiles. Flipkart
+        houses everything you can possibly imagine, from trending electronics like laptops, tablets, smartphones, and
+        mobile accessories to in-vogue fashion staples like shoes, clothing and lifestyle accessories; from modern
+        furniture like sofa sets, dining tables, and wardrobes to appliances that make your life easy like washing
+        machines, TVs, ACs, mixer grinder juicers and other time-saving kitchen and small appliances; from home
+        furnishings like cushion covers, mattresses and bedsheets to toys and musical instruments, we got them all
+        covered. You name it, and you can stay assured about finding them all here. For those of you with erratic
+        working hours, Flipkart is your best bet. Shop in your PJs, at night or in the wee hours of the morning. This
+        e-commerce never shuts down.
+        <br>
+        <br>
+        What's more, with our year-round shopping festivals and events, our prices are irresistible. We're sure you'll
+        find yourself picking up more than what you had in mind. If you are wondering why you should shop from Flipkart
+        when there are multiple options available to you, well, the below will answer your question.
+        <br>
+        <br>
+        <h2>Flipkart Plus</h2>
+        A world of limitless possibilities awaits you - Flipkart Plus was kickstarted as a loyalty reward programme for
+        all its regular customers at zero subscription fee. All you need is 500 supercoins to be a part of this service.
+        For every 100 rupees spent on Flipkart order, Plus members earns 4 supercoins & non-plus members earn 2
+        supercoins. Free delivery, early access during sales and shopping festivals, exchange offers and priority
+        customer service are the top benefits to a Flipkart Plus member. In short, earn more when you shop more!
+        <br>
+        <br>
+        What's more, you can even use the Flipkart supercoins for a number of exciting services, like:
+        <br>
+        An annual Zomato Gold membership
+        <br>
+        An annual Hotstar Premium membership
+        <br>
+        6 months Gaana plus subscription
+        <br>
+        Rupees 550 instant discount on flights on ixigo
+        <br>
+        Check out https://www.flipkart.com/plus/all-offers for the entire list. Terms and conditions apply.
+        <br>
+        <br>
+        <h2>No Cost EMI</h2>
+        In an attempt to make high-end products accessible to all, our No Cost EMI plan enables you to shop with us
+        under EMI, without shelling out any processing fee. Applicable on select mobiles, laptops, large and small
+        appliances, furniture, electronics and watches, you can now shop without burning a hole in your pocket. If
+        you've been eyeing a product for a long time, chances are it may be up for a no cost EMI. Take a look ASAP!
+        Terms and conditions apply.
+        <br>
+        <br>
+        <h2>EMI on Debit Cards</h2>
+        Did you know debit card holders account for 79.38 crore in the country, while there are only 3.14 crore credit
+        card holders? After enabling EMI on Credit Cards, in another attempt to make online shopping accessible to
+        everyone, Flipkart introduces EMI on Debit Cards, empowering you to shop confidently with us without having to
+        worry about pauses in monthly cash flow. At present, we have partnered with Axis Bank, HDFC Bank, State Bank of
+        India and ICICI Bank for this facility. More power to all our shoppers! Terms and conditions apply.
+        <br>
+        <br>
+        <h2>Mobile Exchange Offers</h2>
+        Get an instant discount on the phone that you have been eyeing on. Exchange your old mobile for a new one after
+        the Flipkart experts calculate the value of your old phone, provided it is in a working condition without damage
+        to the screen. If a phone is applicable for an exchange offer, you will see the 'Buy with Exchange' option on
+        the product description of the phone. So, be smart, always opt for an exchange wherever possible. Terms and
+        conditions apply.
+        <br>
+        <br>
+        <h2>What Can You Buy From Flipkart?</h2>
+        <h2>Mobile Phones</h2>
+        From budget phones to state-of-the-art smartphones, we have a mobile for everybody out there. Whether you're
+        looking for larger, fuller screens, power-packed batteries, blazing-fast processors, beautification apps,
+        high-tech selfie cameras or just large internal space, we take care of all the essentials. Shop from top brands
+        in the country like Samsung, Apple, Oppo, Xiaomi, Realme, Vivo, and Honor to name a few. Rest assured, you're
+        buying from only the most reliable names in the market. What's more, with Flipkart's Complete Mobile Protection
+        Plan, you will never again find the need to run around service centres. This plan entails you to a number of
+        post-purchase solutions, starting at as low as Rupees 99 only! Broken screens, liquid damage to phone, hardware
+        and software glitches, and replacements - <b>the Flipkart Complete Mobile Protection</b> covers a comprehensive
+        range of post-purchase problems, with door-to-door services.
+        <br>
+        <br>
+        <h2>Electronic Devices and Accessories</h2>
+        When it comes to laptops, we are not far behind. Filter among dozens of super-fast operating systems, hard disk
+        capacity, RAM, lifestyle, screen size and many other criterias for personalized results in a flash. All you
+        students out there, confused about what laptop to get? Our
+        <b>Back To College Store</b> segregates laptops purpose wise (gaming, browsing and research, project work,
+        entertainment, design, multitasking) with recommendations from top brands and industry experts, facilitating a
+        shopping experience that is quicker and simpler.
+        <br>
+        <br>
+        Photography lovers, you couldn't land at a better page than ours. Cutting-edge DSLR cameras, ever reliable
+        point-and-shoot cameras, millennial favourite instant cameras or action cameras for adventure junkies: our range
+        of cameras is as much for beginners as it is for professionals. Canon, Nikon, GoPro, Sony, and Fujifilm are some
+        big names you'll find in our store. Photography lovers, you couldn't land at a better page than ours.
+        Cutting-edge DSLR cameras, ever reliable point-and-shoot cameras, millennial favourite instant cameras or action
+        cameras for adventure junkies: our range of cameras is as much for beginners as it is for professionals. Canon,
+        Nikon, GoPro, Sony, and Fujifilm are some big names you'll find in our store.
+        <br>
+        <br>
+        Turn your home into a theatre with a stunning surround sound system. Choose from our elaborate range of Sony
+        home theatres, JBL soundbars and Philips tower speakers for an experience to remember.
+        <br>
+        <br>
+        How about jazzing up your phone with our quirky designer cases and covers? Our wide-ranging mobile accessories
+        starting from headphones, power banks, memory cards, mobile chargers, to selfie sticks can prove to be ideal
+        travel companions for you and your phone; never again worry about running out of charge or memory on your next
+        vacation.
+        <br>
+        <br>
+        <h2>Large Appliances</h2>
+        Sleek TVs, power-saving refrigerators, rapid-cooling ACs, resourceful washing machines - discover everything you
+        need to run a house under one roof. Our <b>Dependable TV and Appliance Store</b> ensures zero transit damage,
+        with a replacement guarantee if anything goes wrong; delivery and installation as per your convenience and a
+        double warranty (Official Brand Warranty along with an extended Flipkart Warranty) - rest assured, value for
+        money is what is promised and delivered. Shop from market leaders in the country like Samsung, LG, Whirlpool,
+        Midea, Mi, Vu, Panasonic, Godrej, Sony, Daikin, and Hitachi among many others.
+        <br>
+        <br>
+        ensures zero transit damage, with a replacement guarantee if anything goes wrong; delivery and installation as
+        per your convenience and a double warranty (Official Brand Warranty along with an extended Flipkart Warranty) -
+        rest assured, value for money is what is promised and delivered. Shop from market leaders in the country like
+        Samsung, LG, Whirlpool, Midea, Mi, Vu, Panasonic, Godrej, Sony, Daikin, and Hitachi among many others.
+        <br>
+        <br>
+        For certain product categories, Customers meeting the eligibility criteria will have the option to buy larger
+        quantities. To know more on the eligibility criteria and terms and conditions, please reach out to
+        <a href="mailto:Purchases.oni@flipkart.com">Purchases.oni@flipkart.com</a>
+        <br>
+        <br>
+        <h2>Small Home Appliances</h2>
+        Find handy and practical home appliances designed to make your life simpler: electric kettles, OTGs, microwave
+        ovens, sandwich makers, hand blenders, coffee makers, and many more other time-saving appliances that are truly
+        crafted for a quicker lifestyle. Live life king size with these appliances at home.
+        <br>
+        <br>
+        <h2>Lifestyle</h2>
+        Flipkart, <b>'India ka Fashion Capital'</b>, is your one-stop fashion destination for anything and everything
+        you need to look good. Our exhaustive range of Western and Indian wear, summer and winter clothing, formal and
+        casual footwear, bridal and artificial jewellery, long-lasting make-up, grooming tools and accessories are sure
+        to sweep you off your feet. Shop from crowd favourites like Vero Moda, Forever 21, Only, Arrow, Woodland, Nike,
+        Puma, Revlon, Mac, and Sephora among dozens of other top-of-the-ladder names. From summer staple maxi dresses,
+        no-nonsense cigarette pants, traditional Bandhani kurtis to street-smart biker jackets, you can rely on us for a
+        wardrobe that is up to date. Explore our in-house brands like Metronaut, Anmi, and Denizen, to name a few, for
+        carefully curated designs that are the talk of the town. Get ready to be spoiled for choice.Festivals, office
+        get-togethers, weddings, brunches, or nightwear - Flipkart will have your back each time.
+        <br>
+        <br>
+        <h2>Home and Furniture</h2>
+        Moving to a new place is never easy, especially if you're buying new furniture. Beds, sofa sets, dining tables,
+        wardrobes, and TV units - it's not easy to set up everything again. With the hundreds of options thrown at you,
+        the ride could be overwhelming. What place is reliable, what furniture will stand the test of time? These are
+        questions you must ask before you choose a store. Well, our
+        <b>Durability Certified Furniture Store</b>
+        has not only curated a range of furniture keeping in mind the modern Indian consumer but furniture that comes
+        with a lab certification, ensuring they last you for up to 10 years. Yes, all our furniture has gone through 35
+        stability and load tests so that you receive only the best-quality furniture.
+        <b>Be FurniSure</b>
+        , always. Names to look out for are Nilkamal, Godrej Interio, Urban Ladder, HomeTown, Durian and Perfect Homes.
+        <br>
+        <br>
+        You may have your furniture all set up, but they could end up looking flat and incomplete without complementary
+        decor. Curtains, cushion covers, bed sheets, wall shelves, paintings, floor lamps - find everything that turns a
+        house to an inviting home under one roof at Flipkart.
+        <br>
+        <br>
+        <h2>Baby and Kids</h2>
+        Your kids deserve only the best. From bodysuits, booties, diapers to strollers, if you're an expecting mother or
+        a new mother, you will find everything you need to set sail on a smooth parenting journey with the help of our
+        baby care collection. When it comes to safety, hygiene and comfort, you can rely on us without a second thought.
+        Huggies, Pampers, MamyPoko, and Johnson & Johnson: we host only the most-trusted names in the business for your
+        baby.
+        <br>
+        <br>
+        <h2>Books, Sports and Games</h2>
+        Work hard and no play? We don't believe in that. Get access to best-selling fiction and non-fiction books by
+        your favourite authors, thrilling English and Indian blockbusters, most-wanted gaming consoles, and a tempting
+        range of fitness and sports gadgets and equipment bound to inspire you to get moving.
+        <br>
+        <br>
+        <h2>Grocery/Supermart</h2>
+        Launching into the grocery vertical, Flipkart introduces <b>Supermart</b> that is out to bring everyday
+        essentials close to you. From pulses, spices, dairy, personal and sanitary care, breakfast essentials, health
+        drinks, spreads, ready to cook, grooming to cleaning agents, we are happy to present everything you need to run
+        a house. Now buy Grocery products for as low as 1 Rupee only - our <b>1 Rupee Store</b> presents new products
+        every day for a nominal price of 1 Rupee only. Terms and conditions apply.
+      </div>
+    </div>
+  </div>
+  <!--brand discription -->
+  <!-- footer -->
+  <div class="footer-main">
+    <div>
+      <div class="footer-heading">ABOUT</div>
+      <a href="">Contact Us</a>
+      <a href="">About Us</a>
+      <a href="">Carrers</a>
+      <a href="">Flipkart Stories</a>
+      <a href="">Press </a>
+      <a href="">Corporate Information</a>
+    </div>
+
+    <div>
+      <div class="footer-heading">GROUP COMPANIES</div>
+      <a href="">Myntra</a>
+      <a href="">Cleartrip</a>
+      <a href="">Shopsy</a>
+    </div>
+
+    <div>
+      <div class="footer-heading">HELP</div>
+      <a href="">Payment</a>
+      <a href="">Shipping</a>
+      <a href="">Cancellation & Returns</a>
+      <a href="">FAQ</a>
+    </div>
+
+    <div>
+      <div class="footer-heading">CONSUMER POLICY</div>
+      <a href="">Cancellation & Returns</a>
+      <a href="">Terms Of Use</a>
+      <a href="">Security</a>
+      <a href="">Privacy</a>
+      <a href="">Sitemap</a>
+      <a href="">Grievance Redressal</a>
+      <a href="">EPR Compliance</a>
+    </div>
+
+    <div class="footer-main-border">
+      <div class="footer-heading">Mail US:</div>
+      <div>
+        <span>Flipkart Internet Private Limited, </span>
+        <span>Buildings Alyssa, Begonia &</span>
+        <span>Clove Embassy Tech Village,</span>
+        <span> Outer Ring Road, Devarabeesanahalli Village, </span>
+        <span> Bengaluru, 560103,</span>
+
+      </div>
+
+      <div>
+        <div class="footer-heading">Social Us:</div>
+        <div class="footer-social">
+          <div>
+            <a href="">
+              <img
+                src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjUiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNSAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEyLjkzMzEgMjFDMTcuOTAzNyAyMSAyMS45MzMxIDE2Ljk3MDYgMjEuOTMzMSAxMkMyMS45MzMxIDcuMDI5NDQgMTcuOTAzNyAzIDEyLjkzMzEgM0M3Ljk2MjU0IDMgMy45MzMxMSA3LjAyOTQ0IDMuOTMzMTEgMTJDMy45MzMxMSAxNi45NzA2IDcuOTYyNTQgMjEgMTIuOTMzMSAyMVoiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPHBhdGggZD0iTTE2LjY4MzEgOC4yNUgxNS4xODMxQzE0LjU4NjQgOC4yNSAxNC4wMTQxIDguNDg3MDUgMTMuNTkyMSA4LjkwOTAxQzEzLjE3MDIgOS4zMzA5NyAxMi45MzMxIDkuOTAzMjYgMTIuOTMzMSAxMC41VjIxIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CjxwYXRoIGQ9Ik05LjkzMzExIDEzLjVIMTUuOTMzMSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L3N2Zz4K"
+                alt="">
+            </a>
+          </div>
+          <div>
+            <a href="">
+              <img
+                src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAwXzE4M18yMCkiPgo8cGF0aCBkPSJNMTMuNTQzNiAxMC42MTc5TDIwLjA5NzEgM0gxOC41NDQxTDEyLjg1MzcgOS42MTQ0OEw4LjMwODg3IDNIMy4wNjY4OUw5LjkzOTY0IDEzLjAwMjNMMy4wNjY4OSAyMC45OTA4SDQuNjE5OTRMMTAuNjI5MSAxNC4wMDU2TDE1LjQyODggMjAuOTkwOEgyMC42NzA4TDEzLjU0MzIgMTAuNjE3OUgxMy41NDM2Wk0xMS40MTY1IDEzLjA5MDRMMTAuNzIwMiAxMi4wOTQ0TDUuMTc5NTMgNC4xNjkxMUg3LjU2NDkxTDEyLjAzNjMgMTAuNTY1MUwxMi43MzI2IDExLjU2MTFMMTguNTQ0OCAxOS44NzQ4SDE2LjE1OTVMMTEuNDE2NSAxMy4wOTA4VjEzLjA5MDRaIiBmaWxsPSJ3aGl0ZSIvPgo8L2c+CjxkZWZzPgo8Y2xpcFBhdGggaWQ9ImNsaXAwXzE4M18yMCI+CjxyZWN0IHg9IjMuMDY2ODkiIHk9IjMiIHdpZHRoPSIxNy42MDM5IiBoZWlnaHQ9IjE4IiByeD0iMC4yIiBmaWxsPSJ3aGl0ZSIvPgo8L2NsaXBQYXRoPgo8L2RlZnM+Cjwvc3ZnPgo="
+                alt="">
+            </a>
+          </div>
+          <div>
+            <a href="">
+              <img
+                src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/YoutubeLogo-8425c4.svg"
+                alt="">
+            </a>
+          </div>
+          <div>
+            <a href="">
+              <img
+                src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/InstagramLogo-43f906.svg"
+                alt="" height="20" width="24">
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="footer-main-border2">
+      <div class="footer-heading">Registered Office Address:</div>
+      <div>
+        <span>Flipkart Internet Private Limited,</span>
+        <span> Buildings Alyssa, Begonia & </span>
+        <span> Clove Embassy Tech Village, </span>
+        <span> Outer Ring Road, Devarabeesanahalli Village, </span>
+        <span> Bengaluru, 560103, </span>
+        <span> Karnataka, India </span>
+        <span> CIN : U51109KA2012PTC066107 </span>
+        <span>telephone:044-45614700/044-67415800</span>
+      </div>
+    </div>
+  </div>
+  <!-- footer-->
+
+  <!-- footer ending -->
+  <div class="footer-ending">
+    <div>
+      <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/sell-image-9de8ef.svg"
+        alt="">
+      <a href=""><span>Become a Seller</span></a>
+    </div>
+
+    <div>
+      <img
+        src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/advertise-image-866c0b.svg"
+        alt="">
+      <a href=""><span>Advertise</span></a>
+    </div>
+
+    <div>
+      <img
+        src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/gift-cards-image-d7ff24.svg"
+        alt="">
+      <a href=""><span>Gift Cards</span></a>
+    </div>
+
+    <div>
+      <img
+        src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/help-centre-image-c4ace8.svg"
+        alt="">
+      <a href=""><span>Help Center</span></a>
+    </div>
+    <span>© 2007-2025-
+      <span>Flipkart.com</span>
+    </span>
+
+    <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/payment-method-c454fb.svg"
+      alt="">
+  </div>
+  <!-- footer ending -->
+  <script src="flipkart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>

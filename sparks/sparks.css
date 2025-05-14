@@ -1,0 +1,425 @@
+body{
+    font-family: 'Hind Vadodara', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.bg-image-1 {
+    background: url(https://thesparksfoundationsingapore.org/images/bg3.jpg) no-repeat 0px 0px;
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+}
+.img-fluid {
+    display: block;
+    margin-right: 1em;
+    width: 51px;
+    padding: 5px;
+    height: 51px;
+    float: left;
+    background: linear-gradient(to top, rgba(254, 254, 254, 0.4), rgba(250, 250, 250, 0));
+}
+
+.text-warning {
+    line-height: 36px;
+    letter-spacing: 1.8px;
+    margin-left: 10px;
+}
+
+.navbar-brand p {
+    font-size: 0.9rem;
+    letter-spacing: 1.5px;
+    line-height: 0.8px;
+    margin-top: 10px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+#dropdownMenuLink {
+    color: aliceblue;
+    font-weight: 600;
+    font-size: 20px;
+    margin: 1rem;
+    font-weight: 600;
+}
+
+#dropdownMenuLink:hover {
+    transition: 0.5s;
+    color: #F5B120;
+}
+
+.line {
+    width: 25px;
+    border-top: 2px solid black;
+    margin-top: 20px;
+}
+.line2{
+    height: 2px; 
+    width: 30px;
+    background-color: #F5B120;
+    transform: rotate(90deg); 
+    margin-left: -7px; 
+   margin-bottom: 30px;
+}
+
+.count_number {
+    width: 17px;
+    height: 17px;
+    text-align: center;
+    font-size: 12px;
+    border-radius: 50%;
+    color: black;
+    background: white;
+    transition: transform 0.5;
+}
+
+.count_number {
+    width: 17px;
+    height: 17px;
+    text-align: center;
+    font-size: 12px;
+    border-radius: 50%;
+    color: black;
+    background: white;
+    transition: transform 2s, background 2s;
+    cursor: pointer;
+}
+
+.count_number.transformed {
+    background: #F5B120;
+    transform: rotateX(360deg);
+}
+
+.dropdown-item {
+    padding: 3px 20px;
+}
+
+.dropdown-toggle {
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.spark-found h2 {
+    margin-bottom: 0.2em;
+    letter-spacing: 1px;
+    font-size: 36px;
+    font-weight: 600;
+}
+
+.spark-found h6 {
+    letter-spacing: 1em;
+    margin-bottom: 0.4em;
+}
+
+.spark-found p {
+    line-height: 33px;
+    letter-spacing: 0.4px;
+    font-size: 16px;
+    color: #777;
+}
+
+
+.spark-found a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #1bb4b9;
+    text-decoration: none;
+    letter-spacing: 1px;
+    font-size: 16px;
+    margin-top: 1rem;
+    color: #fff;
+}
+
+.spark-found a:hover {
+    background-color: #F5B120;
+    color: #fff;
+    transform: perspective(1px) translateZ(0);
+    transition: color 0.3s;
+}
+
+
+ /* community  */
+.grid-1-left{
+    width: 50vh;
+    float: left;
+    background-color: #ececec;
+     padding: 1em; 
+}
+.grid-1-left img{
+    width:23.15px;
+    height: 27.2px;
+    margin: 25px; 
+    
+}
+.grid-1-left p{
+    color: #000;
+    margin-left: 20px; 
+    font-size: 16px;
+    letter-spacing: 0.7px;
+}
+.grid-1-left h5{
+    margin-left: 15px; 
+    color: #777;
+    font-size: 21px;
+    letter-spacing: 0.7px;
+}
+
+.boxex:hover{
+      border:2px solid rgb(16, 16, 16) ;
+} 
+
+
+
+/* no changes */
+.make-impact {
+    background: url(https://thesparksfoundationsingapore.org/images/services.jpg) no-repeat 0px 0px;
+    padding: 5em 7em;
+}
+
+.make-impact-inner {
+    color: white;
+    padding: 2em;
+    background: rgba(0, 0, 0, 0.65);
+}
+
+.make-impact-inner p {
+    font-size: 16px;
+    letter-spacing: 0.4px;
+    line-height: 33px;
+}
+
+.make-impact-inner a {
+    padding: 10px 20px;
+    background-color: #1bb4b9;
+    text-decoration: none;
+    letter-spacing: 1px;
+    font-size: 16px;
+    margin-top: 1.5em;
+    color: #fff;
+    text-decoration: none;
+}
+.make-impact-inner:hover a {
+    background-color: #F5B120;
+    color: #fff;
+    transform: perspective(1px) translateZ(0);
+    transition: color 0.3s;
+    color: #fff;
+}
+
+/* community */
+
+/*international*/
+.international {
+    background: url(https://thesparksfoundationsingapore.org/images/register.jpg) no-repeat 0px 0px;
+    padding: 5em 7em;
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+}
+
+.international-left {
+    color: white;
+}
+
+.international-left h3 {
+    font-size: 36px;
+    letter-spacing: 1px;
+    margin: 10px 0 20px 0;
+    margin-bottom: 0.8em;
+}
+
+#internship{
+    font-family: 'Hind Vadodara', sans-serif;
+    font-size: 60px;
+    margin: 10px 0 20px 0;
+    letter-spacing: 1px;
+    color:#F5B120;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: 600;  
+}
+
+#VISIT{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #1bb4b9;
+    text-decoration: none;
+    letter-spacing: 1px;
+    font-size: 16px;
+    margin-top: 2em;
+    color: #fff;
+
+
+    /* hover */
+    &:hover {
+        background-color: #F5B120;
+        color: #fff;
+        transform: perspective(1px) translateZ(0);
+        transition: 0.3s;
+    }
+}
+.international-right {
+    background-color: #1bb4b9;
+    color: white;
+    text-align: center;
+    padding: 2em;
+}
+
+.international-right p {
+    font-size: 16px;
+    letter-spacing: 0.4px;
+    line-height: 22px;
+    color: #aee8e8;
+    width: 70%;
+    margin: 0 auto;
+    margin-bottom: 2em;
+}
+
+.international-right a{
+    padding: 10px 20px;
+    text-transform: uppercase;
+    text-decoration: none;
+    letter-spacing: 1px;
+    font-size: 13px;
+    margin-top: 2em;
+    margin-bottom: 3em;
+    color: #fff;
+}
+
+.international-right a:hover{
+    color:white;
+    background-color: #F5B120;
+}
+
+.international-right h3{
+    font-size: 20px;
+    letter-spacing: 1px;
+    margin-top: 0.8em;
+} 
+/* international */
+
+ /* corporate-partner */
+.corporate-main{
+    padding: 5em;
+}
+.Corporate-heading{
+    padding: 8em;
+}
+.Corporate-heading h3{
+    font-size: 36px;
+    text-transform: capitalize;
+    letter-spacing: 1px;
+    color: #000;
+    margin-bottom: 0.8em;
+}
+.corporate-partner{
+    border-left:3px solid #eee;
+    max-width: 45%;
+    padding-left: 2em;
+}
+.corporate-partner h4{
+    font-size: 1.5em;
+    margin:1.5em 0 0.2em;
+    letter-spacing: 0.8px;
+    color: #F5B120;
+
+
+}
+.corporate-partner p{
+    color: #777;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+    line-height: 32px;
+}
+
+.corporate-partner img{
+  height: 23.15px;
+  width: 27.2px;
+  margin-left: 50px;
+
+}
+
+.corporate-partner a{
+    margin-top: -1em;
+}
+.owl-controls button{
+    margin: 5px;
+    border-radius: 50%;
+    width: 13px;
+    height: 13px;
+    border: 0px;
+    background-color:#000;
+
+}
+.owl-controls button:hover{
+    background-color: #F5B120;
+}
+/* corporate-partner */
+
+/* footer */
+.footer{
+    background-color: rgb(16, 16, 16);
+    padding: 5em 0 4em;
+}
+
+.footer h6 a{
+    color: #F5B120;
+    font-size: 26px;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer img{
+    width: 30px;
+    margin-right: 12px;
+}
+
+.footer p{
+    color: #a6a6a6;
+    line-height: 2em;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+}
+
+.footer h3{
+    color: #fff;
+    font-size: 1.4em;
+    margin: 0.4em 0 0.5em;
+}
+
+.footer ul li{
+    font-size: 14px;
+    list-style-type: none;
+    margin-bottom: 1em;
+    color: #868686;
+}
+
+.footer ul li:hover{
+    cursor: pointer;
+    color: #fff;
+    transition: 0.5s;
+}
+/* footer */
+.grid-1-left{
+    width: 50%;
+    float: left;
+}
+.grid-1-left img{
+    width:23.15px;
+    height: 27.2px;
+}
+/* copy-right */
+.copy-right{
+    color: white;
+    background-color: #000;
+    text-align: center;
+    padding: 10px 0;
+}
+
+.copy-right a{
+    text-decoration: none;
+    color: #1bb4b9;
+}
+/* copy-right */
