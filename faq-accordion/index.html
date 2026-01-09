@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>FAQ Accordion Component</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="accordion" id="faq-list" aria-labelledby="faq-heading">
+        <div class="accordion-header">
+          <h1 id="faq-heading">Frequently Asked Questions</h1>
+          <button type="button" class="toggle-all-btn" id="toggle-all" aria-expanded="false">
+            Expand all
+          </button>
+        </div>
+
+        <details>
+          <summary>How does native &lt;details&gt; support find-in-page?</summary>
+          <div class="answer">
+            <p>
+              Modern browsers keep closed <code>::details-content</code> hidden via
+              <code>content-visibility: hidden</code> rather than <code>display: none</code>, so
+              in-page search can reveal matching answers automatically.
+            </p>
+          </div>
+        </details>
+
+        <details>
+          <summary>Why keep headings outside &lt;summary&gt; elements?</summary>
+          <div class="answer">
+            <p>
+              Screen readers expose <code>summary</code> with a button role, which strips heading
+              semantics inside it. Keeping the section heading outside preserves structural navigation.
+            </p>
+          </div>
+        </details>
+
+        <details>
+          <summary>How are transitions handled when reduced motion is enabled?</summary>
+          <div class="answer">
+            <p>
+              Height and marker rotation animations are nested inside
+              <code>@media (prefers-reduced-motion: no-preference)</code> so reduced-motion users get
+              instant, clean state changes.
+            </p>
+          </div>
+        </details>
+      </section>
+    </main>
+    <script src="script.js" defer></script>
+  </body>
+</html>
