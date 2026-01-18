@@ -1,0 +1,146 @@
+:root {
+  color-scheme: light dark;
+  --bg: #f1f5f9;
+  --surface: #ffffff;
+  --border: #cbd5e1;
+  --text: #0f172a;
+  --muted: #475569;
+  --accent: #2563eb;
+  --accent-text: #ffffff;
+
+  @media (prefers-color-scheme: dark) {
+    --bg: #090d16;
+    --surface: #111827;
+    --border: #273449;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --accent-text: #082f49;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-block-size: 100dvb;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+.pricing-shell {
+  inline-size: min(1020px, 100% - 2rem);
+  margin-inline: auto;
+  padding-block: 3rem;
+}
+
+.pricing-header {
+  display: grid;
+  justify-items: center;
+  gap: 1rem;
+  margin-block-end: 2rem;
+  text-align: center;
+}
+
+.pricing-header h1 {
+  margin: 0;
+  font-size: clamp(1.6rem, 3vw, 2.25rem);
+}
+
+.billing-switch {
+  display: inline-flex;
+  padding: 0.25rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  gap: 0.25rem;
+}
+
+.interval-btn {
+  min-block-size: 36px;
+  padding: 0.45rem 0.9rem;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.interval-btn.is-active {
+  background-color: var(--accent);
+  color: var(--accent-text);
+}
+
+.tiers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.25rem;
+}
+
+.tier-card {
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  gap: 1rem;
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background-color: var(--surface);
+}
+
+.tier-card.is-featured {
+  border-color: var(--accent);
+}
+
+.tier-card h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.price {
+  margin: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 0.25rem;
+}
+
+.amount {
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.unit {
+  color: var(--muted);
+}
+
+.tier-card ul {
+  margin: 0;
+  padding-inline-start: 1.2rem;
+  color: var(--muted);
+  display: grid;
+  gap: 0.45rem;
+}
+
+.cta {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-block-size: 40px;
+  border-radius: 8px;
+  background-color: var(--accent);
+  color: var(--accent-text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.interval-btn:focus-visible,
+.cta:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
