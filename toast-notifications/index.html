@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Accessible Toast Notifications</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="demo-panel">
+      <h1>Notification Queue</h1>
+      <p>Trigger temporary status banners announced politely to assistive technology.</p>
+      <div class="actions">
+        <button type="button" data-variant="success" data-msg="Saved draft settings.">
+          Show Success
+        </button>
+        <button type="button" data-variant="info" data-msg="Syncing workspace metadata...">
+          Show Info
+        </button>
+        <button type="button" data-variant="warning" data-msg="Storage quota above 85%.">
+          Show Warning
+        </button>
+      </div>
+    </main>
+
+    <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="false"></div>
+    <script src="toast.js" defer></script>
+  </body>
+</html>
