@@ -1,24 +1,14 @@
 function count_number(element) {
-    if (element.classList.contains('transformed')) {
-        
-        element.classList.remove('transformed');
-    } else {
-        element.classList.add('transformed');
-    }
+  if (!element) return;
+  element.classList.toggle('transformed');
 }
 
-document.addEventListener('DOMContentLoaded', function() {
-    var carousel = new bootstrap.Carousel(document.querySelector('#carouselExampleRide'));
+document.addEventListener('DOMContentLoaded', () => {
+  const carouselEl = document.querySelector('#carouselExampleRide');
+  if (!carouselEl || typeof bootstrap === 'undefined') return;
 
-    document.querySelector('.circle-control').addEventListener('click', function() {
-        carousel.prev();
-    });
-
-    document.querySelector('.square-control').addEventListener('click', function() {
-        carousel.next();
-    });
-
-    document.querySelector('.triangle-control').addEventListener('click', function() {
-        carousel.next();
-    });
+  const carousel = new bootstrap.Carousel(carouselEl);
+  document.querySelector('.circle-control')?.addEventListener('click', () => carousel.prev());
+  document.querySelector('.square-control')?.addEventListener('click', () => carousel.next());
+  document.querySelector('.triangle-control')?.addEventListener('click', () => carousel.next());
 });
