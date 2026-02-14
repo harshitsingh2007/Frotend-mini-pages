@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Accessible Sign-In Card</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="auth-stage">
+      <form class="auth-card" id="signin-form" novalidate>
+        <h1>Sign in</h1>
+        <p class="subtitle">Access your workspace with email and password.</p>
+
+        <div class="field">
+          <label for="email">Email address</label>
+          <span id="email-hint" class="hint">Use your registered work or personal email.</span>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            aria-describedby="email-hint"
+            required
+          />
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <span id="password-hint" class="hint">Minimum 8 characters required.</span>
+          <div class="password-wrap">
+            <input
+              id="password"
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              minlength="8"
+              aria-describedby="password-hint"
+              required
+            />
+            <button
+              type="button"
+              id="toggle-password"
+              class="toggle-pw"
+              aria-pressed="false"
+            >
+              Show
+            </button>
+          </div>
+        </div>
+
+        <p id="form-status" class="form-status" aria-live="polite"></p>
+        <button type="submit" class="submit-btn">Continue</button>
+      </form>
+    </main>
+    <script src="auth.js" defer></script>
+  </body>
+</html>
