@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Accessible Tab Panel</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="tabs-shell">
+      <h1>Architecture Overview</h1>
+      <div role="tablist" aria-label="Architecture sections" class="tablist">
+        <button type="button" role="tab" id="tab-api" aria-selected="true" aria-controls="panel-api" tabindex="0">
+          API Layer
+        </button>
+        <button type="button" role="tab" id="tab-cache" aria-selected="false" aria-controls="panel-cache" tabindex="-1">
+          Caching
+        </button>
+        <button type="button" role="tab" id="tab-tests" aria-selected="false" aria-controls="panel-tests" tabindex="-1">
+          Testing
+        </button>
+      </div>
+
+      <section role="tabpanel" id="panel-api" aria-labelledby="tab-api" class="tabpanel">
+        <h2>Express Route Validation</h2>
+        <p>Typed middleware validates query params and request payloads before controllers run.</p>
+      </section>
+      <section role="tabpanel" id="panel-cache" aria-labelledby="tab-cache" class="tabpanel" hidden>
+        <h2>Cache Control Headers</h2>
+        <p>Static assets set immutable fingerprints while API JSON stays uncached or short-TTL.</p>
+      </section>
+      <section role="tabpanel" id="panel-tests" aria-labelledby="tab-tests" class="tabpanel" hidden>
+        <h2>Automated Verification</h2>
+        <p>Node built-in test runner validates state transitions and live HTTP endpoints.</p>
+      </section>
+    </main>
+    <script src="tabs.js" defer></script>
+  </body>
+</html>
