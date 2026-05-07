@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Native Dialog Modal Demo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="stage">
+      <h1>Confirm Deployment Action</h1>
+      <p>Demonstrates native <code>&lt;dialog&gt;</code> top-layer modal focus and backdrop containment.</p>
+      <button type="button" id="open-modal" class="btn-primary">Open Confirmation Modal</button>
+    </main>
+
+    <dialog id="confirm-dialog" closedby="any" aria-labelledby="dialog-title">
+      <h1 id="dialog-title">Promote build to production?</h1>
+      <p>This updates the live alias to point at the latest verified release bundle.</p>
+      <form method="dialog" class="dialog-actions">
+        <button value="cancel" autofocus>Cancel</button>
+        <button value="confirm" class="btn-primary">Promote Release</button>
+      </form>
+    </dialog>
+    <p id="modal-result" aria-live="polite" class="result-note"></p>
+    <script src="modal.js" defer></script>
+  </body>
+</html>
