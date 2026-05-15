@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Command Palette Filter</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="palette-box">
+      <label for="cmd-input" class="palette-label">Filter commands</label>
+      <input id="cmd-input" type="search" placeholder="Type to search actions..." autocomplete="off" />
+      <ul id="cmd-list" class="cmd-list">
+        <li data-label="New Repository">New Repository</li>
+        <li data-label="Toggle Dark Theme">Toggle Dark Theme</li>
+        <li data-label="Export JSON Backup">Export JSON Backup</li>
+        <li data-label="Run Test Suite">Run Test Suite</li>
+        <li data-label="Open Keyboard Shortcuts">Open Keyboard Shortcuts</li>
+      </ul>
+      <p id="cmd-empty" hidden>No matching commands.</p>
+    </main>
+    <script src="palette.js" defer></script>
+  </body>
+</html>
