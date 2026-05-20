@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Onboarding Stepper Wizard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="wizard-card">
+      <ol class="steps-nav" aria-label="Setup steps">
+        <li data-step="0" aria-current="step">1. Workspace</li>
+        <li data-step="1">2. Environment</li>
+        <li data-step="2">3. Review</li>
+      </ol>
+
+      <section class="step-panel" data-panel="0">
+        <h1>Name your workspace</h1>
+        <label for="ws-name">Workspace title</label>
+        <input id="ws-name" type="text" placeholder="e.g. Core API" required />
+      </section>
+
+      <section class="step-panel" data-panel="1" hidden>
+        <h1>Select deployment target</h1>
+        <label for="env-select">Target environment</label>
+        <select id="env-select">
+          <option value="preview">Preview</option>
+          <option value="production">Production</option>
+        </select>
+      </section>
+
+      <section class="step-panel" data-panel="2" hidden>
+        <h1>Ready to provision</h1>
+        <p id="summary-text"></p>
+      </section>
+
+      <div class="wizard-actions">
+        <button type="button" id="prev-btn" disabled>Back</button>
+        <button type="button" id="next-btn" class="primary">Next</button>
+      </div>
+    </main>
+    <script src="stepper.js" defer></script>
+  </body>
+</html>
