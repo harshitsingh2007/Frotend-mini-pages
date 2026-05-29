@@ -1,0 +1,46 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f8fafc, #090d16);
+  --surface: light-dark(#ffffff, #111827);
+  --border: light-dark(#cbd5e1, #334155);
+  --text: light-dark(#0f172a, #f1f5f9);
+  --accent: light-dark(#0284c7, #38bdf8);
+
+  &:has(> head > meta[name='color-scheme'][content='dark']) {
+    color-scheme: dark;
+  }
+
+  &:has(> head > meta[name='color-scheme'][content='light']) {
+    color-scheme: light;
+  }
+
+  accent-color: var(--accent);
+}
+
+body {
+  margin: 0;
+  min-block-size: 100dvb;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+.theme-card {
+  inline-size: min(420px, 100%);
+  padding: 1.5rem;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+}
+
+.options {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
