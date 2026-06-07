@@ -1,0 +1,23 @@
+name: Frontend Syntax Check
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check JavaScript syntax
+        run: |
+          node --check tab-panel/tabs.js
+          node --check modal-dialog/modal.js
+          node --check command-palette/palette.js
+          node --check stepper-wizard/stepper.js
+          node --check theme-switcher/theme.js
