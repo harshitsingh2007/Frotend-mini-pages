@@ -1,6 +1,6 @@
 # Frontend Mini Pages
 
-A collection of standalone HTML, CSS, and vanilla JavaScript UI clones and interactive component exercises.
+A collection of standalone HTML, CSS, and vanilla JavaScript UI clones and interactive component exercises. Open `index.html` for the interactive component directory.
 
 ## Clones
 
@@ -17,3 +17,8 @@ A collection of standalone HTML, CSS, and vanilla JavaScript UI clones and inter
 - `profile-card/` — Compact developer profile card built with CSS logical properties
 - `toast-notifications/` — Accessible `aria-live="polite"` toast notification stack
 - `auth-card/` — Accessible sign-in card with `autocomplete` hints and password visibility toggle
+- `tab-panel/` — ARIA `tablist`/`tabpanel` widget with arrow-key navigation
+- `modal-dialog/` — Native `<dialog>` confirmation modal with `overscroll-behavior` containment
+- `command-palette/` — Real-time command filter list
+- `stepper-wizard/` — Multi-step onboarding flow with `aria-current="step"`
+- `theme-switcher/` — `<meta name="color-scheme">` tri-state light/dark/system switcher
